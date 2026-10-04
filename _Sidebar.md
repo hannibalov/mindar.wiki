@@ -1,0 +1,6 @@
+* [Inicio](Home)
+* [1. Preparación del Entorno](1-Preparacion-del-Entorno)
+* [2. Rastreo de Imágenes](2-Rastreo-de-Imagenes)
+* [3. Rastreo Facial](3-Rastreo-Facial)
+* [4. Interactividad y Animación](4-Interactividad-y-Animacion)
+* [5. Publicación del Proyecto](5-Publicacion-del-Proyecto)
