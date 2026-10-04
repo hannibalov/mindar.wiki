@@ -1,21 +1,49 @@
-# 2. Rastreo de Imágenes (Image Tracking)
+# 2. Rastreo de Imágenes y Selección del Target
 
-El rastreo de imágenes nos permite hacer que un objeto 3D aparezca exactamente sobre una imagen del mundo real cuando la apuntamos con nuestra cámara (por ejemplo, el diseño de una tarjeta de visita, la portada de un libro o un póster).
+Dado que ya conoces A-Frame, la parte del código web para el rastreo de imágenes te resultará muy sencilla. Sin embargo, el **mayor desafío** en cualquier proyecto de Image Tracking no es el código, sino **elegir la imagen correcta** (el *Target*).
 
-## 2.1 Compilar la Imagen Objetivo
+Si la imagen física no es buena, el modelo 3D temblará, desaparecerá rápidamente o ni siquiera llegará a mostrarse.
 
-MindAR necesita procesar tu imagen de antemano para saber cómo reconocerla rápidamente. Para ello:
+## 2.1 ¿Qué hace que una imagen sea buena para AR?
 
-1. **Elige tu imagen**: Debe ser de buena calidad, tener alto contraste y detalles asimétricos (las imágenes lisas o con patrones muy repetitivos no funcionan bien).
-2. Abre la herramienta oficial: [MindAR Target Compiler](https://hiukim.github.io/mind-ar-js-doc/tools/compile)
-3. Arrastra tu imagen al recuadro para que la procese.
-4. Una vez procesada (te mostrará el porcentaje de reconocimiento), haz clic en **Download**. Se descargará un archivo con extensión `.mind` (por ejemplo, `targets.mind`).
+MindAR, al igual que otros motores de visión por computador, no "ve" la imagen como los humanos. En su lugar, la pasa a escala de grises y extrae **Puntos de Característica (Feature Points)**. Un punto de característica es típicamente un cambio brusco de contraste, como una esquina o un borde afilado.
 
-Crea una carpeta llamada `assets` dentro de tu proyecto y guarda este archivo allí.
+Basándonos en la guía oficial de MindAR, aquí tienes las 4 reglas de oro:
 
-## 2.2 Creando el archivo HTML básico
+### 1. Alto número de esquinas y bordes definidos
+El algoritmo busca "esquinas" (píxeles que tienen cambios bruscos de intensidad en múltiples direcciones). 
+* ❌ **Mal:** Círculos perfectos, líneas rectas simples o logotipos minimalistas.
+* ✅ **Bien:** Imágenes detalladas, paisajes urbanos, mucho texto o ilustraciones complejas.
 
-Crea un archivo llamado `index.html` en la raíz de tu proyecto e incluye el siguiente código:
+### 2. Evitar degradados y colores sólidos
+Como MindAR descarta el color y busca contraste, los degradados suaves o los grandes fondos de un solo color se consideran áreas "vacías" para el algoritmo.
+* ❌ **Mal:** Un cielo azul gigante o un degradado suave de rojo a amarillo.
+* ✅ **Bien:** Imágenes con texturas rugosas, patrones caóticos o alto contraste en blanco y negro.
+
+### 3. Evitar patrones repetitivos
+Si tu imagen tiene un patrón que se repite (como un tablero de ajedrez o una pared de ladrillos), el algoritmo extraerá muchos puntos de característica, **pero se confundirá**. Al haber muchos puntos idénticos, no sabrá exactamente a qué parte de la imagen está apuntando la cámara.
+* ❌ **Mal:** Tableros de ajedrez, lunares, fachadas de edificios uniformes.
+* ✅ **Bien:** Imágenes asimétricas y únicas en cada uno de sus cuadrantes.
+
+### 4. Distribución uniforme
+Tus puntos de característica deben estar repartidos por toda la imagen. Si tienes un lienzo blanco con un logotipo muy detallado solo en la esquina inferior izquierda, el rastreo se perderá fácilmente si la cámara no enfoca exactamente esa esquina.
+
+---
+
+## 2.2 Compilar la Imagen (Target Compiler)
+
+Una vez elegida tu imagen:
+1. Ve a la herramienta oficial: [MindAR Target Compiler](https://hiukim.github.io/mind-ar-js-doc/tools/compile)
+2. Sube tu imagen. La herramienta la procesará y **te mostrará los puntos de característica que ha detectado** sobre tu imagen. *¡Esta es la prueba de fuego! Revisa visualmente si hay suficientes puntos y si están bien distribuidos.*
+3. Descarga el archivo generado (`.mind`).
+
+Guarda este archivo en tu carpeta `assets/` (por ejemplo, `assets/targets.mind`).
+
+---
+
+## 2.3 Código A-Frame condensado
+
+Como ya conoces A-Frame, integrar MindAR solo requiere cargar sus scripts y usar el componente `mindar-image` en `<a-scene>`. Aquí tienes la estructura esencial:
 
 ```html
 <html>
@@ -25,46 +53,23 @@ Crea un archivo llamado `index.html` en la raíz de tu proyecto e incluye el sig
     <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
   </head>
   <body>
-    <!-- Aquí configuramos la escena de A-Frame y le indicamos dónde está el archivo .mind -->
+    <!-- 1. Inicializar MindAR apuntando a nuestro archivo compilado -->
     <a-scene mindar-image="imageTargetSrc: ./assets/targets.mind;" color-space="sRGB" renderer="colorManagement: true, physicallyCorrectLights" vr-mode-ui="enabled: false" device-orientation-permission-ui="enabled: false">
       
       <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
       
-      <!-- Esto define el objeto que aparecerá en la imagen -->
+      <!-- 2. Asignar el contenido al índice de la imagen (0 es la primera imagen) -->
       <a-entity mindar-image-target="targetIndex: 0">
-        <!-- Por ahora, un simple plano azul semitransparente -->
-        <a-plane color="blue" opacity="0.5" position="0 0 0" height="0.5" width="1" rotation="0 0 0"></a-plane>
+        <!-- 3. Coloca aquí tu contenido 3D de A-Frame -->
+        <a-box color="red" position="0 0 0" scale="0.5 0.5 0.5"></a-box>
       </a-entity>
+      
     </a-scene>
   </body>
 </html>
 ```
 
-Abre este archivo haciendo clic derecho y seleccionando **Open with Live Server**. Si usas tu cámara web y apuntas al póster o imagen que usaste, deberías ver un rectángulo azul encima de ella.
-
-## 2.3 Añadiendo Modelos 3D
-
-Para cargar un modelo 3D (formato `.gltf` o `.glb`) en lugar de un rectángulo plano, modificamos la escena para importar el modelo usando `<a-assets>` y mostrarlo con `<a-gltf-model>`.
-
-*(Asegúrate de conseguir un modelo gratuito desde plataformas como Sketchfab, descárgalo en formato `.glb`, llámalo `modelo.glb` y ponlo en tu carpeta `assets/`)*
-
-```html
-    <a-scene mindar-image="imageTargetSrc: ./assets/targets.mind;">
-      <!-- Cargamos los recursos en memoria -->
-      <a-assets>
-        <a-asset-item id="miModelo" src="./assets/modelo.glb"></a-asset-item>
-      </a-assets>
-
-      <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
-      
-      <!-- Asignamos el recurso cargado al marcador -->
-      <a-entity mindar-image-target="targetIndex: 0">
-        <a-gltf-model rotation="0 0 0" position="0 0 0" scale="0.1 0.1 0.1" src="#miModelo"></a-gltf-model>
-      </a-entity>
-    </a-scene>
-```
-
-Podrás usar los atributos `position="X Y Z"`, `scale="X Y Z"` (tamaño) y `rotation="X Y Z"` para ajustar la posición y el ángulo correctos de tu modelo.
+Abre este archivo con tu servidor local, apunta la cámara a tu imagen física, ¡y el cubo rojo debería aparecer anclado a ella de forma estable!
 
 ---
 

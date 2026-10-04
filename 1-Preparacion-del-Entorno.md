@@ -24,16 +24,10 @@ Para que el navegador nos dé permiso de usar la cámara, debemos simular que el
 
 *💡 ¿Cómo se usa?* Cuando tengas tu archivo HTML abierto, simplemente harás clic derecho sobre el código y seleccionarás **"Open with Live Server"**. Se abrirá tu navegador y podrás ver los cambios al instante cada vez que guardes el archivo.
 
-## 1.3 Recursos recomendados (Si partes de cero)
-
-Para este tutorial no necesitas ser un experto en programación, pero utilizaremos un lenguaje de marcado llamado **HTML**. HTML utiliza "etiquetas" (texto encerrado entre `<` y `>`) para darle estructura a la web.
-
-Como vamos a utilizar **A-Frame**, casi todo nuestro proyecto de Realidad Aumentada consistirá en escribir etiquetas HTML.
-
-Si nunca antes has visto cómo es un archivo HTML, te recomendamos ver este video corto de 5 minutos antes de continuar:
-- [¿Qué es HTML? (Vídeo en español)](https://www.youtube.com/watch?v=FN1zKEDXN_M)
-
-Si entiendes conceptos básicos como qué es un `<head>`, un `<body>` y cómo abrir `<etiqueta>` y cerrar `</etiqueta>`, ¡estás más que listo para continuar!
+## 1.3 Recursos necesarios
+Como ya tienes experiencia previa con HTML y A-Frame, el flujo de trabajo te resultará muy familiar. Solo asegúrate de tener una carpeta de proyecto bien estructurada, por ejemplo:
+- `index.html` (tu código principal)
+- `assets/` (donde guardaremos los modelos 3D y los archivos `.mind`)
 
 ---
 
