@@ -1,4 +1,4 @@
-Pas anterior: [<<<Importar objectes](aframe-5-entitats)
+Pas anterior: [<<<Importar objectes](aframe-5-entitats-ca)
 
 <h1>Links:</h1>
 
@@ -29,6 +29,6 @@ El codi de l'escena quedaria així:
     </a-scene>
 ```
 
-**Següent pas:** [Ús d'iframe>>>](aframe-7-iframe)
+**Següent pas:** [Ús d'iframe>>>](aframe-7-iframe-ca)
 
 <hr>

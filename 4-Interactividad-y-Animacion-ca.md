@@ -1,57 +1,57 @@
-# 4. Interactividad y Animación
+# 4. Interactivitat i Animació
 
-Tener un modelo 3D estático en pantalla está bien, pero añadir animaciones y hacer que respondan cuando los tocamos convierte la experiencia en algo mucho más completo.
+Tenir un model 3D estàtic a la pantalla està bé, però afegir animacions i fer que responguin quan els toquem converteix l'experiència en una cosa molt més completa.
 
-## 4.1 Reproducir animaciones de Modelos 3D
+## 4.1 Reproduir animacions de Models 3D
 
-Muchos modelos descargables `.gltf` o `.glb` vienen con animaciones incorporadas de fábrica (por ejemplo, un animal caminando, un pájaro moviendo las alas, un motor girando). En A-Frame, para reproducir estas animaciones, necesitamos importar un script adicional que maneja la línea de tiempo.
+Molts models descarregables `.gltf` o `.glb` vénen amb animacions incorporades de fàbrica (per exemple, un animal caminant, un ocell movent les ales, un motor girant). A A-Frame, per reproduir aquestes animacions, necessitem importar un script addicional que gestiona la línia de temps.
 
-Añade este script en tu `<head>`, justo debajo de los de A-Frame y MindAR:
+Afegeix aquest script al teu `<head>`, just a sota dels d'A-Frame i MindAR:
 ```html
 <script src="https://cdn.jsdelivr.net/gh/donmccurdy/aframe-extras@v7.0.0/dist/aframe-extras.min.js"></script>
 ```
 
-Luego, en el lugar de tu modelo 3D, añade el atributo `animation-mixer`:
+Després, en el lloc del teu model 3D, afegeix l'atribut `animation-mixer`:
 
 ```html
-<a-gltf-model src="#pajaro" animation-mixer></a-gltf-model>
+<a-gltf-model src="#ocell" animation-mixer></a-gltf-model>
 ```
-Con ese simple paso, si tu modelo incluye animaciones en su archivo, se empezarán a reproducir en bucle automáticamente en cuanto el objeto aparezca en escena.
+Amb aquest simple pas, si el teu model inclou animacions en el seu arxiu, començaran a reproduir-se en bucle automàticament tan bon punt l'objecte aparegui en escena.
 
-## 4.2 Añadir Interactividad (Hacer clic sobre los modelos)
+## 4.2 Afegir Interactivitat (Fer clic sobre els models)
 
-Para que el usuario pueda hacer clic con el ratón (o tocar la pantalla con el dedo en su móvil) sobre el objeto 3D virtual, necesitamos incluir un elemento llamado "raycaster". Básicamente simula un rayo invisible que sale de la cámara hasta donde tocamos para detectar qué objetos golpea.
+Perquè l'usuari pugui fer clic amb el ratolí (o tocar la pantalla amb el dit al seu mòbil) sobre l'objecte 3D virtual, necessitem incloure un element anomenat "raycaster". Bàsicament simula un raig invisible que surt de la càmera fins on toquem per detectar quins objectes colpeja.
 
-**Paso 1:** Configura tu cámara para detectar toques en pantalla, actualizando la línea del `<a-camera>`:
+**Pas 1:** Configura la teva càmera per detectar tocs a la pantalla, actualitzant la línia del `<a-camera>`:
 ```html
-<a-camera position="0 0 0" look-controls="enabled: false" cursor="fuse: false; rayOrigin: mouse;" raycaster="far: 10000; objects: .interactivo"></a-camera>
+<a-camera position="0 0 0" look-controls="enabled: false" cursor="fuse: false; rayOrigin: mouse;" raycaster="far: 10000; objects: .interactiu"></a-camera>
 ```
 
-**Paso 2:** Dale la clase que especificaste (`interactivo`) a los modelos 3D sobre los que vas a querer hacer clic:
+**Pas 2:** Dóna-li la classe que has especificat (`interactiu`) als models 3D sobre els quals voldràs fer clic:
 ```html
-<a-gltf-model src="#miModelo" class="interactivo" position="0 0 0"></a-gltf-model>
+<a-gltf-model src="#elMeuModel" class="interactiu" position="0 0 0"></a-gltf-model>
 ```
 
-**Paso 3:** Crea un pequeño script de JavaScript y ponlo justo antes de cerrar la etiqueta `</body>` de tu archivo, para capturar el evento de clic:
+**Pas 3:** Crea un petit script de JavaScript i posa'l just abans de tancar l'etiqueta `</body>` del teu arxiu, per capturar l'esdeveniment de clic:
 
 ```html
 <script>
   document.addEventListener("DOMContentLoaded", function() {
-    // Buscamos nuestro modelo que tiene la clase
-    const miModelo = document.querySelector('.interactivo');
+    // Busquem el nostre model que té la classe
+    const elMeuModel = document.querySelector('.interactiu');
     
-    // Le decimos qué hacer cuando escuche un click
-    miModelo.addEventListener('click', function() {
-      // En este caso, abrirá una página web.
+    // Li diem què fer quan escolti un clic
+    elMeuModel.addEventListener('click', function() {
+      // En aquest cas, obrirà una pàgina web.
       window.open('https://www.google.com', '_blank');
     });
   });
 </script>
 ```
 
-¡Ahora tu modelo 3D actuará como un botón virtual! Puedes usar la misma lógica con JavaScript para hacer lo que quieras: abrir tu portafolio personal, redirigir a una página de compra, mostrar un texto en pantalla, reproducir un archivo de audio o cambiar el modelo de color.
+Ara el teu model 3D actuarà com un botó virtual! Pots utilitzar la mateixa lògica amb JavaScript per fer el que vulguis: obrir el teu portafoli personal, redirigir a una pàgina de compra, mostrar un text a la pantalla, reproduir un arxiu d'àudio o canviar el color del model.
 
 ---
 
-➡️ **[Siguiente: 5. Publicación del Proyecto](5-Publicacion-del-Proyecto)**
-⬅️ **[Anterior: 3. Rastreo Facial](3-Rastreo-Facial)**
+➡️ **[Següent: 5. Publicació del Projecte](5-Publicacion-del-Proyecto-ca)**
+⬅️ **[Anterior: 3. Rastreig Facial](3-Rastreo-Facial-ca)**

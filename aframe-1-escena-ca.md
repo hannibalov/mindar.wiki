@@ -61,4 +61,4 @@ Els navegadors com Firefox o Chrome també proporcionen un mode Inspector simila
 
 
 **Proper pas:**
- [Recursos>>>](aframe-2-assets)
+ [Recursos>>>](aframe-2-assets-ca)

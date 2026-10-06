@@ -61,4 +61,4 @@ Los navegadores como Firefox o Chrome también proporcionan un modo Inspector si
 
 
 **Próximo paso:**
-[Recursos>>>](aframe-2-assets#es)
+[Recursos>>>](aframe-2-assets-es)

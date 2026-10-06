@@ -1,3 +1,6 @@
+
+**Autor:** Jaume Ferrer
+
 La realitat augmentada consisteix en la superposició d’imatge digital damunt de la imatge procedent del món físic amb el resultat d’augmentar la nostra experiència del tangible mitjançant la incorporació d’elements intangibles [[1](#ref1)].
 
 Les fixacions virtuals són considerades un dels primers sistemes de realitat augmentada. Van ser desenvolupades per Louis B. Rosemberg el 1992 [[2](#ref2)] com a part de la seva recerca en telepresència i tenien com a objectiu facilitar, mitjançant guies o ajuts visuals, la tasca d’una persona que controlava a distància una eina motoritzada. La persona que usava el sistema disposava d’un exoesquelet mitjançant el qual controlava els moviments d’un braç robotitzat. Des d’un visor ajustat a la cara que rebia informació d’una càmera, podia veure la imatge de la zona d’acció del braç, i uns gràfics superposats a la imatge li proporcionaven indicacions per a facilitar els moviments. Els resultats dels seus experiments demostraren la utilitat de la realitat augmentada per a millorar la rapidesa en l’execució correcta de les tasques.

@@ -1,3 +1,6 @@
+
+**Author:** Jaume Ferrer
+
 Augmented reality consists of the superimposition of digital images on top of images coming from the physical world, with the result of augmenting our experience of the tangible through the incorporation of intangible elements [[1](#ref1)].
 
 Virtual fixtures are considered one of the first augmented reality systems. They were developed by Louis B. Rosenberg in 1992 [[2](#ref2)] as part of his research in telepresence and aimed to facilitate, through visual guides or aids, the task of a person remotely controlling a motorized tool. The person using the system wore an exoskeleton through which they controlled the movements of a robotic arm. From a head-mounted display that received information from a camera, they could see the image of the arm's action area, and graphics superimposed on the image provided instructions to facilitate the movements. The results of his experiments demonstrated the usefulness of augmented reality to improve speed in the correct execution of tasks.

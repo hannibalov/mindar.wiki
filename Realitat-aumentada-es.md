@@ -1,3 +1,6 @@
+
+**Autor:** Jaume Ferrer
+
 La realidad aumentada consiste en la superposición de imagen digital sobre la imagen procedente del mundo físico con el resultado de aumentar nuestra experiencia de lo tangible mediante la incorporación de elementos intangibles [[1](#ref1)].
 
 Las fijaciones virtuales son consideradas uno de los primeros sistemas de realidad aumentada. Fueron desarrolladas por Louis B. Rosemberg en 1992 [[2](#ref2)] como parte de su investigación en telepresencia y tenían como objetivo facilitar, mediante guías o ayudas visuales, la tarea de una persona que controlaba a distancia una herramienta motorizada. La persona que usaba el sistema disponía de un exoesqueleto mediante el cual controlaba los movimientos de un brazo robotizado. Desde un visor ajustado a la cara que recibía información de una cámara, podía ver la imagen de la zona de acción del brazo, y unos gráficos superpuestos a la imagen le proporcionaban indicaciones para facilitar los movimientos. Los resultados de sus experimentos demostraron la utilidad de la realidad aumentada para mejorar la rapidez en la ejecución correcta de las tareas.

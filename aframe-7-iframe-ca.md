@@ -1,4 +1,4 @@
-Pas anterior: [<<<Links](aframe-6-link)
+Pas anterior: [<<<Links](aframe-6-link-ca)
 
 <h1>Ús d'iframe:</h1>
 

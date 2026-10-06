@@ -1,35 +1,56 @@
-# 1. Preparación del Entorno
+# 1. Preparació de l'Entorn
 
-Antes de comenzar a escribir código, necesitamos instalar un par de herramientas básicas que nos facilitarán mucho el trabajo. No te preocupes, todas son gratuitas y ampliamente utilizadas en el mundo del desarrollo web.
+Abans de començar a escriure codi, necessitem preparar el nostre entorn de treball. Tot i que desenvoluparem amb tecnologies web (HTML i JavaScript), no ens serveix obrir directament l'arxiu HTML fent doble clic al navegador. Necessitem un **servidor web local**.
 
-## 1.1 El Editor de Código (Visual Studio Code)
+Per què?
+Per raons de seguretat, els navegadors moderns bloquegen l'accés a la càmera i als arxius locals (com models 3D) si la pàgina no s'està executant en un servidor (és a dir, si l'URL comença per `file://` en lloc de `http://` o `https://`).
 
-Necesitamos un programa para escribir nuestros archivos de texto (HTML y JavaScript). Aunque en teoría podrías usar el Bloc de notas, un editor moderno colorea el texto para evitar errores y tiene atajos útiles.
+## Eines necessàries
 
-Recomendamos usar **Visual Studio Code (VS Code)**.
-- **Descárgalo aquí:** [Visual Studio Code](https://code.visualstudio.com/)
-- La instalación es la estándar (siguiente, siguiente, aceptar).
+Només necessitarem dues eines completament gratuïtes:
 
-## 1.2 Un Servidor Local (Live Server)
+1. **Un Editor de Codi**: Recomanem [Visual Studio Code (VS Code)](https://code.visualstudio.com/), ja que és gratuït, molt utilitzat i té extensions útils.
+2. **Un Servidor Local**: Utilitzarem una extensió de VS Code anomenada "Live Server".
 
-**Esto es muy importante:** Por razones de seguridad, los navegadores web modernos no te permiten acceder a la cámara de tu ordenador o cargar modelos 3D si simplemente haces doble clic en un archivo `.html` desde tus carpetas.
+### Pas 1: Instal·lar Visual Studio Code
+Si encara no ho tens instal·lat, descarrega'l i instal·la'l des de la seva pàgina oficial.
 
-Para que el navegador nos dé permiso de usar la cámara, debemos simular que el archivo está alojado en un servidor web real. Para esto usaremos una extensión de VS Code llamada **Live Server**.
+### Pas 2: Instal·lar l'extensió "Live Server"
+1. Obre VS Code.
+2. Vés a l'apartat d'Extensions (la icona d'uns quadres al menú lateral esquerre).
+3. Busca **"Live Server"** (l'autor normalment és *Ritwick Dey*).
+4. Fes clic a **Install** (Instal·lar).
 
-### Cómo instalar Live Server:
-1. Abre Visual Studio Code.
-2. En la barra lateral izquierda, haz clic en el icono de **Extensiones** (son cuatro cuadrados que forman uno más grande).
-3. En el buscador, escribe `Live Server`.
-4. Busca la que está creada por *Ritwick Dey* y pulsa **Instalar**.
+### Pas 3: Crear la carpeta del projecte
+1. Crea una carpeta nova al teu ordinador (per exemple, `mindar-tutorial`).
+2. Obre aquesta carpeta amb VS Code (`Arxiu > Obrir Carpeta...`).
+3. Dins de VS Code, crea un nou arxiu anomenat `index.html`.
 
-*💡 ¿Cómo se usa?* Cuando tengas tu archivo HTML abierto, simplemente harás clic derecho sobre el código y seleccionarás **"Open with Live Server"**. Se abrirá tu navegador y podrás ver los cambios al instante cada vez que guardes el archivo.
+## L'estructura base d'A-Frame i MindAR
 
-## 1.3 Recursos necesarios
-Como ya tienes experiencia previa con HTML y A-Frame, el flujo de trabajo te resultará muy familiar. Solo asegúrate de tener una carpeta de proyecto bien estructurada, por ejemplo:
-- `index.html` (tu código principal)
-- `assets/` (donde guardaremos los modelos 3D y los archivos `.mind`)
+A-Frame és l'entorn de renderitzat 3D que farà que els nostres models es vegin a la pantalla. MindAR és el cervell de visió per computador que interpretarà què veu la càmera. Ambdós s'integren de manera molt natural.
 
----
+Obre el teu arxiu `index.html` i copia aquesta estructura bàsica de HTML:
 
-➡️ **[Siguiente: 2. Rastreo de Imágenes](2-Rastreo-de-Imagenes)**
-⬅️ **[Anterior: Inicio](Home)**
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>El meu primer projecte MindAR</title>
+    
+    <!-- 1. Importar A-Frame (El motor 3D) -->
+    <script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+    
+    <!-- 2. Importar MindAR i la seva integració amb A-Frame -->
+    <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.2/dist/mindar-image-aframe.prod.js"></script>
+  </head>
+  <body>
+    <!-- Aquí anirà la nostra escena 3D i AR -->
+  </body>
+</html>
+```
+
+Ja tens el teu entorn preparat! En el pròxim pas, afegirem els elements per fer el nostre primer rastreig d'imatges.
+
+➡️ **[Següent: 2. Rastreig d'Imatges](2-Rastreo-de-Imagenes-ca)**

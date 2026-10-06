@@ -1,4 +1,4 @@
-Pas anterior: [<<<Incorporar recursos](aframe-2-assets)
+Pas anterior: [<<<Incorporar recursos](aframe-2-assets-ca)
 
 <h1>Animar objectes:</h1>
 
@@ -27,6 +27,6 @@ El codi sencer de l'escena quedaria així:
 ```
 
 
-**Proper pas:** [Interaccionar amb objectes>>>](aframe-4-interaccio)
+**Proper pas:** [Interaccionar amb objectes>>>](aframe-4-interaccio-ca)
 
 <hr>

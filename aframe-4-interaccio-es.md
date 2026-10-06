@@ -1,4 +1,4 @@
-Paso anterior: [<<<Animar objectes](aframe-3-animacio#es)
+Paso anterior: [<<<Animar objectes](aframe-3-animacio-es)
 
 <h1>Interactuar con objetos:</h1>
 
@@ -40,4 +40,4 @@ El código entero de la escena quedaría así:
     </a-scene>
 ```
 
-**Próximo paso:** [Importar objetos>>>](aframe-5-entitats#es)
+**Próximo paso:** [Importar objetos>>>](aframe-5-entitats-es)

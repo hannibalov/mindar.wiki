@@ -1,4 +1,4 @@
-Paso anterior: [<<<Escena](aframe-1-escena#es)
+Paso anterior: [<<<Escena](aframe-1-escena-es)
 
 <h1>Incorporar recursos (assets):</h1>
 
@@ -36,4 +36,4 @@ El código de la escena quedaría así (en este ejemplo el entorno 'arches' del 
 ```
 
 
-**Próximo paso:** [Animar objectos>>>](aframe-3-animacio#es)
+**Próximo paso:** [Animar objectos>>>](aframe-3-animacio-es)

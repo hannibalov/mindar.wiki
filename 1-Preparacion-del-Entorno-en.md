@@ -1,35 +1,56 @@
-# 1. Preparación del Entorno
+# 1. Environment Setup
 
-Antes de comenzar a escribir código, necesitamos instalar un par de herramientas básicas que nos facilitarán mucho el trabajo. No te preocupes, todas son gratuitas y ampliamente utilizadas en el mundo del desarrollo web.
+Before we start writing code, we need to prepare our working environment. Although we will be developing with web technologies (HTML and JavaScript), opening the HTML file directly by double-clicking it in the browser won't work. We need a **local web server**.
 
-## 1.1 El Editor de Código (Visual Studio Code)
+Why?
+For security reasons, modern browsers block access to the camera and local files (like 3D models) if the page is not running on a server (i.e., if the URL starts with `file://` instead of `http://` or `https://`).
 
-Necesitamos un programa para escribir nuestros archivos de texto (HTML y JavaScript). Aunque en teoría podrías usar el Bloc de notas, un editor moderno colorea el texto para evitar errores y tiene atajos útiles.
+## Necessary Tools
 
-Recomendamos usar **Visual Studio Code (VS Code)**.
-- **Descárgalo aquí:** [Visual Studio Code](https://code.visualstudio.com/)
-- La instalación es la estándar (siguiente, siguiente, aceptar).
+We will only need two completely free tools:
 
-## 1.2 Un Servidor Local (Live Server)
+1. **A Code Editor**: We recommend [Visual Studio Code (VS Code)](https://code.visualstudio.com/), as it is free, widely used, and has useful extensions.
+2. **A Local Server**: We will use a VS Code extension called "Live Server".
 
-**Esto es muy importante:** Por razones de seguridad, los navegadores web modernos no te permiten acceder a la cámara de tu ordenador o cargar modelos 3D si simplemente haces doble clic en un archivo `.html` desde tus carpetas.
+### Step 1: Install Visual Studio Code
+If you haven't installed it yet, download and install it from its official website.
 
-Para que el navegador nos dé permiso de usar la cámara, debemos simular que el archivo está alojado en un servidor web real. Para esto usaremos una extensión de VS Code llamada **Live Server**.
+### Step 2: Install the "Live Server" extension
+1. Open VS Code.
+2. Go to the Extensions section (the squares icon in the left side menu).
+3. Search for **"Live Server"** (the author is usually *Ritwick Dey*).
+4. Click **Install**.
 
-### Cómo instalar Live Server:
-1. Abre Visual Studio Code.
-2. En la barra lateral izquierda, haz clic en el icono de **Extensiones** (son cuatro cuadrados que forman uno más grande).
-3. En el buscador, escribe `Live Server`.
-4. Busca la que está creada por *Ritwick Dey* y pulsa **Instalar**.
+### Step 3: Create the project folder
+1. Create a new folder on your computer (for example, `mindar-tutorial`).
+2. Open this folder with VS Code (`File > Open Folder...`).
+3. Inside VS Code, create a new file named `index.html`.
 
-*💡 ¿Cómo se usa?* Cuando tengas tu archivo HTML abierto, simplemente harás clic derecho sobre el código y seleccionarás **"Open with Live Server"**. Se abrirá tu navegador y podrás ver los cambios al instante cada vez que guardes el archivo.
+## The base structure of A-Frame and MindAR
 
-## 1.3 Recursos necesarios
-Como ya tienes experiencia previa con HTML y A-Frame, el flujo de trabajo te resultará muy familiar. Solo asegúrate de tener una carpeta de proyecto bien estructurada, por ejemplo:
-- `index.html` (tu código principal)
-- `assets/` (donde guardaremos los modelos 3D y los archivos `.mind`)
+A-Frame is the 3D rendering engine that will make our models appear on the screen. MindAR is the computer vision brain that will interpret what the camera sees. Both integrate very naturally.
 
----
+Open your `index.html` file and copy this basic HTML structure:
 
-➡️ **[Siguiente: 2. Rastreo de Imágenes](2-Rastreo-de-Imagenes)**
-⬅️ **[Anterior: Inicio](Home)**
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My first MindAR project</title>
+    
+    <!-- 1. Import A-Frame (The 3D engine) -->
+    <script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+    
+    <!-- 2. Import MindAR and its A-Frame integration -->
+    <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.2/dist/mindar-image-aframe.prod.js"></script>
+  </head>
+  <body>
+    <!-- Our 3D and AR scene will go here -->
+  </body>
+</html>
+```
+
+Your environment is now ready! In the next step, we will add the elements to perform our first image tracking.
+
+➡️ **[Next: 2. Image Tracking](2-Rastreo-de-Imagenes-en)**

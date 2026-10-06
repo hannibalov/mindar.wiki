@@ -1,3 +1,6 @@
+
+**Autor:** Jaume Ferrer
+
 Consideremos estas tres escenas:
 
 > *Escena 1.* Una niña que camina por una plaza sostiene un teléfono móvil en la mano y mueve el brazo a un lado y a otro sin dejar de mirar la pantalla, que le va mostrando la calle ante ella vista desde el punto de vista de la cámara. No está usando el móvil para grabar nada, está buscando algo. De repente, se para y exclama triunfante: «¡Ya te he encontrado!» Mediante una aplicación, en la pantalla del móvil la niña puede ver la plaza con sus bancos, juegos infantiles, algún papel en el suelo, y en medio de la escena, un monstruo de colores chillones. El resto de gente que está en la plaza no lo ve, solo la niña, a menos que alguien más tenga también un móvil con la misma aplicación. El dispositivo está aumentando digitalmente y de forma consistente la realidad física que le rodea. La niña sabe que el monstruo no está realmente ahí, pero al mismo tiempo está disfrutando de la experiencia de encontrar en la plaza el personaje que buscaba.

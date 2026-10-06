@@ -1,3 +1,6 @@
+
+**Author:** Jaume Ferrer
+
 It consists of augmenting the virtual environment with stimuli from the physical world. Here the digital part already has a determining weight, but the physical world is still present as a reinforcement. We can find two very different approaches:
 
 * The digitized physical world: when the image coming from the physical world is captured by a camera and incorporated into the virtual world. For example, in the case of a chroma key in a television studio, where the entire set is a digital creation, except for the image of the presenter, which is being captured in the physical world and inserted into the virtual environment.

@@ -1,4 +1,4 @@
-Paso anterior: [<<<Links](aframe-6-link#es)
+Paso anterior: [<<<Links](aframe-6-link-en)
 
 <h1>Uso de iframe:</h1>
 

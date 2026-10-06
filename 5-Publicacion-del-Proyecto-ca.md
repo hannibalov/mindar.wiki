@@ -1,39 +1,39 @@
-# 5. Publicación del Proyecto
+# 5. Publicació del Projecte
 
-Una vez que tengas tu experiencia de Realidad Aumentada funcionando localmente en tu ordenador, el último paso lógico es subirla a internet. Esto te permitirá enseñarla a todo el mundo sin que tengan que instalar nada.
+Un cop tinguis la teva experiència de Realitat Augmentada funcionant localment al teu ordinador, l'últim pas lògic és pujar-la a internet. Això et permetrà ensenyar-la a tothom sense que hagin d'instal·lar res.
 
-## 5.1 La importancia del HTTPS
+## 5.1 La importància de l'HTTPS
 
-**Hay un requisito indispensable:** Para que los navegadores de los teléfonos móviles (Google Chrome, Safari de iOS, etc.) den permiso a una página web para acceder a la cámara frontal o trasera, la web **DEBE** ser segura, y usar un certificado SSL. Esto significa que la dirección de tu página tiene que empezar por `https://` y no simplemente por `http://`. 
+**Hi ha un requisit indispensable:** Perquè els navegadors dels telèfons mòbils (Google Chrome, Safari d'iOS, etc.) donin permís a una pàgina web per accedir a la càmera frontal o posterior, la web **HA DE** ser segura i usar un certificat SSL. Això vol dir que l'adreça de la teva pàgina ha de començar per `https://` i no simplement per `http://`. 
 
-Afortunadamente, hoy en día existen muchos servicios de alojamiento de páginas web estáticas gratuitos que configuran automáticamente certificados HTTPS.
+Afortunadament, avui en dia existeixen molts serveis d'allotjament de pàgines web estàtiques gratuïts que configuren automàticament certificats HTTPS.
 
-## 5.2 Publicar usando GitHub Pages (El método recomendado)
+## 5.2 Publicar usant GitHub Pages (El mètode recomanat)
 
-Ya que muy probablemente este tutorial esté alojado en un repositorio de GitHub, la manera más directa y sin complicaciones de alojar tu proyecto es usando **GitHub Pages**.
+Atès que molt probablement aquest tutorial estigui allotjat en un repositori de GitHub, la manera més directa i sense complicacions d'allotjar el teu projecte és usant **GitHub Pages**.
 
-### Instrucciones para publicar:
-1. Asegúrate de tener una cuenta de GitHub y haber creado un repositorio para tu código.
-2. Sube todos los archivos de tu proyecto (`index.html`, y los recursos 3D e imágenes en tus subcarpetas, por ejemplo `assets/`) a la rama principal de tu repositorio.
-3. En la interfaz web de tu repositorio de GitHub, dirígete a la pestaña **Settings** (Configuración) localizada en la barra superior.
-4. En el menú de navegación de la parte izquierda, desliza hacia abajo y haz clic en **Pages**.
-5. Donde pone **Source** (o Build and deployment > Branch), despliega el selector que dice *None* y elige tu rama principal (habitualmente llamada **main** o **master**).
-6. Deja la carpeta como `/root` y pulsa **Save** (Guardar).
+### Instruccions per publicar:
+1. Assegura't de tenir un compte de GitHub i haver creat un repositori per al teu codi.
+2. Puja tots els arxius del teu projecte (`index.html`, i els recursos 3D i imatges a les teves subcarpetes, per exemple `assets/`) a la branca principal del teu repositori.
+3. A la interfície web del teu repositori de GitHub, dirigeix-te a la pestanya **Settings** (Configuració) localitzada a la barra superior.
+4. Al menú de navegació de la part esquerra, llisca cap avall i fes clic a **Pages**.
+5. On posa **Source** (o Build and deployment > Branch), desplega el selector que diu *None* i tria la teva branca principal (habitualment anomenada **main** o **master**).
+6. Deixa la carpeta com `/root` i prem **Save** (Guardar).
 
-Espera uno o dos minutos. Si refrescas la página, GitHub Pages te mostrará un mensaje indicando que tu sitio está publicado, con un enlace que tendrá el formato: `https://[tu-nombre-de-usuario].github.io/[nombre-del-repositorio]/`
+Espera un o dos minuts. Si refresques la pàgina, GitHub Pages et mostrarà un missatge indicant que el teu lloc està publicat, amb un enllaç que tindrà el format: `https://[el-teu-nom-d-usuari].github.io/[nom-del-repositori]/`
 
-## 5.3 Comparte con facilidad (Generar un QR)
+## 5.3 Comparteix amb facilitat (Generar un QR)
 
-En Realidad Aumentada, la fricción es tu enemigo. No debes pedir a tus usuarios que escriban en el móvil un enlace de Github larguísimo con letras y números.
+En Realitat Augmentada, la fricció és el teu enemic. No has de demanar als teus usuaris que escriguin al mòbil un enllaç de Github llarguíssim amb lletres i números.
 
-Para facilitarlo enormemente:
-1. Copia tu URL segura de Github Pages.
-2. Ve a un generador de códigos gratuito en internet (como *QRCode Monkey* o similares).
-3. Pega tu URL y descarga la imagen resultante.
+Per facilitar-ho enormement:
+1. Copia la teva URL segura de Github Pages.
+2. Vés a un generador de codis gratuït a internet (com *QRCode Monkey* o similars).
+3. Enganxa la teva URL i descarrega la imatge resultant.
 
-Este código QR es lo único que el usuario necesita. Puedes incluirlo en una diapositiva de presentación, en una tarjeta de negocios impresa o en una web corporativa. Los usuarios solo usarán la cámara de su teléfono móvil estándar para apuntar al QR y tu experiencia AR se lanzará automáticamente en su navegador en apenas segundos.
+Aquest codi QR és l'únic que l'usuari necessita. Pots incloure'l en una diapositiva de presentació, en una targeta de negocis impresa o en una web corporativa. Els usuaris només faran servir la càmera del seu telèfon mòbil estàndard per apuntar al QR i la teva experiència AR es llançarà automàticament al seu navegador en només segons.
 
 ---
 
-⬅️ **[Anterior: 4. Interactividad y Animación](4-Interactividad-y-Animacion)**
-🏠 **[Volver al Inicio](Home)**
+⬅️ **[Anterior: 4. Interactivitat i Animació](4-Interactividad-y-Animacion-ca)**
+🏠 **[Tornar a l'Inici](Home-ca)**

@@ -1,3 +1,6 @@
+
+**Autor:** Jaume Ferrer
+
 Consisteix a augmentar l’entorn virtual amb estímuls procedents del món físic. Aquí la part digital ja té un pes determinant, però el món físic encara hi és present com a reforç. Podem trobar dos plantejaments molt diferents:
 
 * El món físic digitalitzat: quan la imatge procedent del món físic és captada per una càmera i incorporada al món virtual. Per exemple, en el cas d’un croma en un estudi de televisió, on tot el plató és una creació digital, tret de la imatge del presentador, que està sent captada al món físic i inserida dins de l’entorn virtual.

@@ -1,4 +1,4 @@
-Pas anterior: [<<<Escena](aframe-1-escena)
+Pas anterior: [<<<Escena](aframe-1-escena-ca)
 
 <h1>Incorporar recursos (assets):</h1>
 
@@ -35,6 +35,6 @@ El codi de l'escena quedaria així (en aquest exemple l'entorn 'arches' del pas 
     </a-scene>
 ```
 
-**Proper pas:** [Animar objectes>>>](aframe-3-animacio)
+**Proper pas:** [Animar objectes>>>](aframe-3-animacio-ca)
 
 <hr>

@@ -1,3 +1,6 @@
+
+**Author:** Jaume Ferrer
+
 Consider these three scenes:
 
 > *Scene 1.* A girl walking through a square holds a mobile phone in her hand and moves her arm back and forth while continuing to look at the screen, which shows the street in front of her from the camera's point of view. She is not using the phone to record anything; she is looking for something. Suddenly, she stops and exclaims triumphantly: "I found you!" Through an application, on the phone screen the girl can see the square with its benches, playground equipment, a piece of paper on the ground, and in the middle of the scene, a brightly colored monster. The rest of the people in the square cannot see it, only the girl, unless someone else also has a mobile with the same application. The device is digitally and consistently augmenting the physical reality that surrounds her. The girl knows that the monster is not really there, but at the same time she is enjoying the experience of finding the character she was looking for in the square.

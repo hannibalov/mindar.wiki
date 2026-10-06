@@ -1,4 +1,4 @@
-Pas anterior: [<<<Interaccionar amb objectes](aframe-4-interaccio)
+Pas anterior: [<<<Interaccionar amb objectes](aframe-4-interaccio-ca)
 
 <h1>Importar objectes:</h1>
 
@@ -72,6 +72,6 @@ El codi de l'escena quedaria així:
 ```
 
 **Proper pas:**
- [Links>>>](aframe-6-link)
+ [Links>>>](aframe-6-link-ca)
 
 <hr>

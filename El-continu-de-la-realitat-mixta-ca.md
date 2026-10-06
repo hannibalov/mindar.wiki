@@ -1,3 +1,6 @@
+
+**Autor:** Jaume Ferrer
+
 Considerem aquestes tres escenes:
 
 > *Escena 1.* Una nena que camina per una plaça sosté un telèfon mòbil a la mà i mou el braç a un costat i a l’altre sense deixar de mirar la pantalla, que li va mostrant el carrer davant seu vist des del punt de vista de la càmera. No està usant el mòbil per a enregistrar res, està buscant alguna cosa. De sobte, es para i exclama triomfant: «Ja t’he trobat!» Mitjançant una aplicació, a la pantalla del mòbil la nena pot veure la plaça amb els seus bancs, jocs infantils, algun paper a terra, i al mig de l’escena, un monstre de coloraines llampants. La resta de gent que és a la plaça no el veu, només la nena, tret que algú més tingui també un mòbil amb la mateixa aplicació. El dispositiu està augmentant digitalment i de forma consistent la realitat física que l’envolta. La nena sap que el monstre no és realment allà, però al mateix temps està gaudint de l’experiència de trobar a la plaça el personatge que buscava.

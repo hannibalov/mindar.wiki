@@ -1,4 +1,4 @@
-Paso anterior: [<<<Importar objetos](aframe-5-entitats#es)
+Paso anterior: [<<<Importar objetos](aframe-5-entitats-es)
 
 <h1>Links:</h1>
 
@@ -29,4 +29,4 @@ El código de la escena quedaría así:
     </a-scene>
 ```
 
-**Siguiente paso:** [Uso de iframe>>>](aframe-7-iframe#es)
+**Siguiente paso:** [Uso de iframe>>>](aframe-7-iframe-es)

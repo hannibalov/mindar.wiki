@@ -1,3 +1,6 @@
+
+**Autor:** Jaume Ferrer
+
 Consiste en aumentar el entorno virtual con estímulos procedentes del mundo físico. Aquí la parte digital ya tiene un peso determinante, pero el mundo físico todavía está presente como refuerzo. Podemos encontrar dos planteamientos muy diferentes:
 
 * El mundo físico digitalizado: cuando la imagen procedente del mundo físico es captada por una cámara e incorporada al mundo virtual. Por ejemplo, en el caso de un croma en un estudio de televisión, donde todo el plató es una creación digital, excepto la imagen del presentador, que está siendo captada en el mundo físico e insertada dentro del entorno virtual.

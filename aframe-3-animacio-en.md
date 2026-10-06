@@ -1,4 +1,4 @@
-Paso anterior: [<<<Incorporar recursos](aframe-2-assets#es)
+Paso anterior: [<<<Incorporar recursos](aframe-2-assets-en)
 
 <h1>Animar objetos:</h1>
 
@@ -27,4 +27,4 @@ El código entero de la escena quedaría así:
 ```
 
 
-**Próximo paso:** [Interaccionar con objetos>>>](aframe-4-interaccio#es)
+**Próximo paso:** [Interaccionar con objetos>>>](aframe-4-interaccio-en)

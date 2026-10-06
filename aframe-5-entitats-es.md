@@ -1,4 +1,4 @@
-Paso anterior: [<<<Interaccionar con objetos](aframe-4-interaccio#es)
+Paso anterior: [<<<Interaccionar con objetos](aframe-4-interaccio-es)
 
 <h1>Importar objectos:</h1>
 
@@ -73,4 +73,4 @@ El código de la escena quedaría así:
 ```
 
 **Próximo paso:**
-[Links>>>](aframe-6-link#es)
+[Links>>>](aframe-6-link-es)
