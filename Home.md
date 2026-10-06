@@ -1,28 +1,96 @@
-# Bienvenido al Tutorial de MindAR
+# Wiki
 
-¡Bienvenido! En este tutorial aprenderás a crear experiencias de Realidad Aumentada (AR) para la web utilizando **MindAR** y **A-Frame**. 
+Bienvenido / Benvingut / Welcome
 
-## ¿Qué es MindAR?
-[MindAR](https://www.mindar.org/) es una biblioteca de código abierto para WebAR. Te permite crear aplicaciones de realidad aumentada que se ejecutan directamente en un navegador web (tanto en tu ordenador como en tu teléfono móvil), sin necesidad de que el usuario descargue o instale ninguna aplicación externa.
+Selecciona un idioma / Selecciona un idioma / Select a language:
 
-### ¿Por qué WebAR en lugar de Unity u otros motores?
-Para crear proyectos de realidad aumentada tradicionales, se suelen utilizar motores potentes como Unity junto con herramientas como Vuforia o ARFoundation. Aunque son muy completos, tienen algunas barreras:
-- **Curva de aprendizaje:** Aprender la interfaz de Unity y programación en C# puede ser abrumador si no tienes experiencia previa en el desarrollo de videojuegos o 3D.
-- **Fricción para el usuario:** Para ver tu experiencia AR, las personas deben buscar y descargar una aplicación desde la App Store o Google Play.
+- [Español (ES)](#español)
+- [Català (CA)](#català)
+- [English (EN)](#english)
 
-Con **MindAR y tecnologías web**:
-- Es muy accesible. Si sabes un poco de HTML (o puedes seguir unas instrucciones paso a paso), puedes empezar inmediatamente. No hace falta saber de motores de videojuegos.
-- La experiencia se abre al instante: basta con enviar un enlace web o pedir a la gente que escanee un código QR.
+---
 
-## ¿Qué aprenderás en este tutorial?
-Este tutorial está diseñado específicamente para que puedas empezar de cero (sin saber usar Unity). Te guiaremos paso a paso a través de:
+# Español
 
-1. **Preparación del Entorno:** Cómo configurar tu ordenador con las herramientas gratuitas necesarias.
-2. **Rastreo de Imágenes:** Hacer que un modelo 3D aparezca al apuntar la cámara a un póster o tarjeta.
-3. **Rastreo Facial:** Colocar objetos virtuales como gafas, sombreros o máscaras sobre tu rostro usando tu webcam.
-4. **Interactividad:** Dar vida a la experiencia añadiendo animaciones básicas y eventos que respondan al hacer clic.
-5. **Publicación:** Subir tu proyecto a internet de forma gratuita para que cualquiera pueda probarlo en su móvil.
+## 1. Tutorial A-Frame
+* [Home A-Frame](aframe-Home-es)
+* [Escena](aframe-1-escena-es)
+* [Assets](aframe-2-assets-es)
+* [Animación](aframe-3-animacio-es)
+* [Interacción](aframe-4-interaccio-es)
+* [Entidades](aframe-5-entitats-es)
+* [Links](aframe-6-link-es)
+* [Iframe](aframe-7-iframe-es)
 
-¡Si estás listo, comencemos!
+## 2. Tutorial MindAR
+* [Inicio MindAR](Home-es)
+* [1. Preparación del Entorno](1-Preparacion-del-Entorno-es)
+* [2. Rastreo de Imágenes](2-Rastreo-de-Imagenes-es)
+* [3. Rastreo Facial](3-Rastreo-Facial-es)
+* [4. Interactividad y Animación](4-Interactividad-y-Animacion-es)
+* [5. Publicación del Proyecto](5-Publicacion-del-Proyecto-es)
 
-➡️ **[Siguiente: 1. Preparación del Entorno](1-Preparacion-del-Entorno)**
+## 3. Artículos de Realidad Virtual
+* [El continuo de la realidad mixta](El-continu-de-la-realitat-mixta-es)
+* [Realidad aumentada](Realitat-aumentada-es)
+* [Realidad y virtualidad](Realitat-i-virtualitat-es)
+* [Realidad virtual](Realitat-virtual-es)
+* [Virtualidad aumentada](Virtualitat-aumentada-es)
+
+---
+
+# Català
+
+## 1. Tutorial A-Frame
+* [Home A-Frame](aframe-Home-ca)
+* [Escena](aframe-1-escena-ca)
+* [Assets](aframe-2-assets-ca)
+* [Animació](aframe-3-animacio-ca)
+* [Interacció](aframe-4-interaccio-ca)
+* [Entitats](aframe-5-entitats-ca)
+* [Links](aframe-6-link-ca)
+* [Iframe](aframe-7-iframe-ca)
+
+## 2. Tutorial MindAR
+* [Inici MindAR](Home-ca)
+* [1. Preparació de l'Entorn](1-Preparacion-del-Entorno-ca)
+* [2. Rastreig d'Imatges](2-Rastreo-de-Imagenes-ca)
+* [3. Rastreig Facial](3-Rastreo-Facial-ca)
+* [4. Interactivitat i Animació](4-Interactividad-y-Animacion-ca)
+* [5. Publicació del Projecte](5-Publicacion-del-Proyecto-ca)
+
+## 3. Articles de Realitat Virtual
+* [El continu de la realitat mixta](El-continu-de-la-realitat-mixta-ca)
+* [Realitat augmentada](Realitat-aumentada-ca)
+* [Realitat i virtualitat](Realitat-i-virtualitat-ca)
+* [Realitat virtual](Realitat-virtual-ca)
+* [Virtualitat augmentada](Virtualitat-aumentada-ca)
+
+---
+
+# English
+
+## 1. A-Frame Tutorial
+* [Home A-Frame](aframe-Home-en)
+* [Scene](aframe-1-escena-en)
+* [Assets](aframe-2-assets-en)
+* [Animation](aframe-3-animacio-en)
+* [Interaction](aframe-4-interaccio-en)
+* [Entities](aframe-5-entitats-en)
+* [Links](aframe-6-link-en)
+* [Iframe](aframe-7-iframe-en)
+
+## 2. MindAR Tutorial
+* [MindAR Home](Home-en)
+* [1. Environment Setup](1-Preparacion-del-Entorno-en)
+* [2. Image Tracking](2-Rastreo-de-Imagenes-en)
+* [3. Face Tracking](3-Rastreo-Facial-en)
+* [4. Interactivity and Animation](4-Interactividad-y-Animacion-en)
+* [5. Project Publishing](5-Publicacion-del-Proyecto-en)
+
+## 3. Virtual Reality Articles
+* [The mixed reality continuum](El-continu-de-la-realitat-mixta-en)
+* [Augmented reality](Realitat-aumentada-en)
+* [Reality and virtuality](Realitat-i-virtualitat-en)
+* [Virtual reality](Realitat-virtual-en)
+* [Augmented virtuality](Virtualitat-aumentada-en)
