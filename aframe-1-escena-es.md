@@ -10,14 +10,14 @@ Partimos de una estructura típica de documento HTML dividida en HEAD y BODY que
   <HTML>
     <HEAD></HEAD>
     <BODY></BODY>
-  <HTML>
+  </HTML>
 ```
 
 En la parte del HEAD debemos incluir una llamada a la librería A-FRAME:
 
 ```html
    <HEAD>
-     <script src="https://aframe.io/releases/0.6.1/aframe.min.js"></script>
+     <script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
    </HEAD>
 ```
 
@@ -25,8 +25,8 @@ Y, para disponer de un en torno 3D de forma inmediata y poder poner a prueba la 
 
 ```html
    <HEAD>
-     <script src="https://aframe.io/releases/0.6.1/aframe.min.js"></script>
-     <script src="https://unpkg.com/aframe-environment-component@1.0.0/dist/aframe-environment-component.min.js">  </script>
+     <script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+     <script src="https://unpkg.com/aframe-environment-component@1.5.0/dist/aframe-environment-component.min.js">  </script>
    </HEAD>
 ```
 

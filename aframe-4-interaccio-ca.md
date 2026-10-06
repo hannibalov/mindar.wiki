@@ -14,12 +14,12 @@ Comencem afegint a l'escena un tag `<a-camera>` dins del qual fem visible un pun
       </a-camera>
 ```
 
-A continuació, afegim al nostre cub (que recordem que ja té una animació de canvi d'escala que es va repetint) una nova animació amb la propietat `begin="mouseenter"` de manera que engegui quan detecti el nostre cursor. Aquesta animació actua sobre la propietat rotation i fa giravoltar el cub:
+A continuació, afegim al nostre cub (que recordem que ja té una animació de canvi d'escala que es va repetint) una nova animació amb la propietat `startEvents: mouseenter` de manera que engegui quan detecti el nostre cursor. Aquesta animació actua sobre la propietat rotation i fa giravoltar el cub:
 
 ```html
-      <a-box position="3 3 -10" rotation="0 45 45" scale="2 2 2" src="#boxTexture">
-        <a-animation attribute="scale" direction="alternate" dur="1000" repeat="indefinite" to="2.2 2.2 2.2"></a-animation>
-        <a-animation attribute="rotation" begin="mouseenter" dur="300" to="360 45 45"></a-animation>
+      <a-box position="3 3 -10" rotation="0 45 45" scale="2 2 2" src="#boxTexture"
+             animation__scale="property: scale; dir: alternate; dur: 1000; loop: true; to: 2.2 2.2 2.2"
+             animation__mouseenter="property: rotation; startEvents: mouseenter; dur: 300; to: 360 45 45">
       </a-box>
 ```
 El codi sencer de l'escena quedaria així:
@@ -29,9 +29,9 @@ El codi sencer de l'escena quedaria així:
       <a-assets>
         <img id="boxTexture" src="oxid.png">
       </a-assets>     
-      <a-box position="3 3 -10" rotation="0 45 45" scale="2 2 2" src="#boxTexture">
-        <a-animation attribute="scale" direction="alternate" dur="1000" repeat="indefinite" to="2.2 2.2 2.2"></a-animation>
-        <a-animation attribute="rotation" begin="mouseenter" dur="300" to="360 45 45"></a-animation>
+      <a-box position="3 3 -10" rotation="0 45 45" scale="2 2 2" src="#boxTexture"
+             animation__scale="property: scale; dir: alternate; dur: 1000; loop: true; to: 2.2 2.2 2.2"
+             animation__mouseenter="property: rotation; startEvents: mouseenter; dur: 300; to: 360 45 45">
       </a-box>
       <a-text value="Welcome!" color="#ff0000" position="-0.9 0.2 -3" scale="1.5 1.5 1.5"></a-text>    
       <a-camera>

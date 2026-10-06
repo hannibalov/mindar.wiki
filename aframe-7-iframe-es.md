@@ -4,7 +4,7 @@ Paso anterior: [<<<Links](aframe-6-link#es)
 
 En este paso mostramos un ejemplo de cómo incorporar una escena externa A-Frame dentro de una página web html convencional mediante el uso del tag `<iframe>`. Podéis encontrar el código en el repositorio: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/8_iframe.html
 
-Esta explicación mujer por hecho que quién la lee conoce CSS, HTML y Javascript.
+Esta explicación da por hecho que quién la lee conoce CSS, HTML y Javascript.
 
 Incorporar una escena externa A-Frame mediante el tag `<iframe>` es trivial:
 

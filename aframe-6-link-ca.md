@@ -18,9 +18,9 @@ El codi de l'escena quedaria així:
         <img id="boxTexture" src="oxid.png">
         <img id="boxTexture2" src="toMonkey.png">
       </a-assets>    
-      <a-box position="3 3 -10" rotation="0 45 45" scale="2 2 2" src="#boxTexture">
-        <a-animation attribute="scale" direction="alternate" dur="1000" repeat="indefinite" to="2.2 2.2 2.2"></a-animation>
-        <a-animation attribute="rotation" begin="mouseenter" dur="300" to="360 45 45"></a-animation>
+      <a-box position="3 3 -10" rotation="0 45 45" scale="2 2 2" src="#boxTexture"
+             animation__scale="property: scale; dir: alternate; dur: 1000; loop: true; to: 2.2 2.2 2.2"
+             animation__mouseenter="property: rotation; startEvents: mouseenter; dur: 300; to: 360 45 45">
       </a-box>
       <a-link href="monkey03.html" title="go to monkey" image="#boxTexture2" peekMode="false" position="-2 2 -3"></a-link>    
       <a-camera>

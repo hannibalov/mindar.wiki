@@ -10,14 +10,14 @@ Partim d'una estructura típica de document HTML dividida en  HEAD i BODY que po
   <HTML>
     <HEAD></HEAD>
     <BODY></BODY>
-  <HTML>
+  </HTML>
 ```
 
 A la part del HEAD hem d'incloure una crida a la llibreria A-FRAME:
 
 ```html
    <HEAD>
-     <script src="https://aframe.io/releases/0.6.1/aframe.min.js"></script>
+     <script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
    </HEAD>
 ```
 
@@ -25,8 +25,8 @@ I, per tal de disposar d'un entorn 3D de forma immediata i poder posar a prova l
 
 ```html
    <HEAD>
-     <script src="https://aframe.io/releases/0.6.1/aframe.min.js"></script>
-     <script src="https://unpkg.com/aframe-environment-component@1.0.0/dist/aframe-environment-component.min.js">  </script>
+     <script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+     <script src="https://unpkg.com/aframe-environment-component@1.5.0/dist/aframe-environment-component.min.js">  </script>
    </HEAD>
 ```
 
