@@ -21,8 +21,9 @@ Este tutorial está diseñado específicamente para que puedas empezar de cero (
 2. **Rastreo de Imágenes:** Hacer que un modelo 3D aparezca al apuntar la cámara a un póster o tarjeta.
 3. **Rastreo Facial:** Colocar objetos virtuales como gafas, sombreros o máscaras sobre tu rostro usando tu webcam.
 4. **Interactividad:** Dar vida a la experiencia añadiendo animaciones básicas y eventos que respondan al hacer clic.
-5. **Publicación:** Subir tu proyecto a internet de forma gratuita para que cualquiera pueda probarlo en su móvil.
+
+*(Para subir y compartir tu proyecto en internet, consulta la [guía de publicación del tutorial de A-Frame](aframe-8-publicacio-es)).*
 
 ¡Si estás listo, comencemos!
 
-➡️ **[Siguiente: 1. Preparación del Entorno](1-Preparacion-del-Entorno)**
+➡️ **[Siguiente: 1. Preparación del Entorno](1-Preparacion-del-Entorno-es)**

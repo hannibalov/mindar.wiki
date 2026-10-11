@@ -74,5 +74,4 @@ Hemos definido el estilo `#go` de forma que el `<div>` se convierte en un peque�
   </body>
 </html>
 ```
-**Fin del tutorial** 
-[<<<Regresar al índice](https://gitlab.com/webXR/Tutorial_A-Frame_basic/wikis/home#es)
+**Siguiente paso:** [Publicación del proyecto>>>](aframe-8-publicacio-es)

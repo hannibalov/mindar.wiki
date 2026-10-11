@@ -21,7 +21,8 @@ Aquest tutorial està dissenyat específicament perquè puguis començar de zero
 2. **Rastreig d'Imatges:** Fer que un model 3D aparegui en apuntar la càmera cap a un pòster o targeta.
 3. **Rastreig Facial:** Col·locar objectes virtuals com ulleres, barrets o màscares sobre el teu rostre fent servir la teva webcam.
 4. **Interactivitat:** Donar vida a l'experiència afegint animacions bàsiques i esdeveniments que responguin en fer clic.
-5. **Publicació:** Pujar el teu projecte a internet de manera gratuïta perquè qualsevol pugui provar-lo al seu mòbil.
+
+*(Per pujar i compartir el teu projecte a internet, consulta la [guia de publicació del tutorial d'A-Frame](aframe-8-publicacio-ca)).*
 
 Si estàs a punt, comencem!
 

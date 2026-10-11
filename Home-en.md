@@ -21,7 +21,8 @@ This tutorial is specifically designed so that you can start from scratch (witho
 2. **Image Tracking:** Making a 3D model appear when pointing the camera at a poster or card.
 3. **Face Tracking:** Placing virtual objects like glasses, hats, or masks on your face using your webcam.
 4. **Interactivity:** Bringing the experience to life by adding basic animations and events that respond on click.
-5. **Publishing:** Uploading your project to the internet for free so that anyone can test it on their mobile phone.
+
+*(To upload and share your project online, check the [publishing guide in the A-Frame tutorial](aframe-8-publicacio-en)).*
 
 If you are ready, let's get started!
 

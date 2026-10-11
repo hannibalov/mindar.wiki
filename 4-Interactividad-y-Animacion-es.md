@@ -53,5 +53,6 @@ Para que el usuario pueda hacer clic con el ratón (o tocar la pantalla con el d
 
 ---
 
-➡️ **[Siguiente: 5. Publicación del Proyecto](5-Publicacion-del-Proyecto)**
-⬅️ **[Anterior: 3. Rastreo Facial](3-Rastreo-Facial)**
+🌐 **[Publicación: Publicar el Proyecto (Tutorial A-Frame)](aframe-8-publicacio-es)**
+⬅️ **[Anterior: 3. Rastreo Facial](3-Rastreo-Facial-es)**
+🏠 **[Volver al Inicio](Home-es)**

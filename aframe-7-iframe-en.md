@@ -74,5 +74,4 @@ We styled `#go` so that the `<div>` becomes a small semi-transparent rectangle o
   </body>
 </html>
 ```
-**End of tutorial** 
-[<<<Back to index](aframe-Home-en)
+**Next step:** [Publishing the project>>>](aframe-8-publicacio-en)

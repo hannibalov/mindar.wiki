@@ -74,7 +74,4 @@ Hem definit l'estil `#go` de manera que el `<div>` esdevé un petit rectangle se
   </body>
 </html>
 ```
-**Fi del tutorial** 
-[<<<Tornar a l'índex](https://gitlab.com/webXR/Tutorial_A-Frame_basic/wikis/home)
-
-<hr>
+**Següent pas:** [Publicació del projecte>>>](aframe-8-publicacio-ca)

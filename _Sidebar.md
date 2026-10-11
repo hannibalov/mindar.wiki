@@ -9,6 +9,7 @@
 * [Entidades](aframe-5-entitats-es)
 * [Links](aframe-6-link-es)
 * [Iframe](aframe-7-iframe-es)
+* [Publicación](aframe-8-publicacio-es)
 
 ## 2. Tutorial MindAR
 * [Inicio MindAR](Home-es)
@@ -16,7 +17,6 @@
 * [2. Rastreo de Imágenes](2-Rastreo-de-Imagenes-es)
 * [3. Rastreo Facial](3-Rastreo-Facial-es)
 * [4. Interactividad y Animación](4-Interactividad-y-Animacion-es)
-* [5. Publicación del Proyecto](5-Publicacion-del-Proyecto-es)
 
 ## 3. Artículos de Realidad Virtual
 * [El continuo de la realidad mixta](El-continu-de-la-realitat-mixta-es)
@@ -38,6 +38,7 @@
 * [Entitats](aframe-5-entitats-ca)
 * [Links](aframe-6-link-ca)
 * [Iframe](aframe-7-iframe-ca)
+* [Publicació](aframe-8-publicacio-ca)
 
 ## 2. Tutorial MindAR
 * [Inici MindAR](Home-ca)
@@ -45,7 +46,6 @@
 * [2. Rastreig d'Imatges](2-Rastreo-de-Imagenes-ca)
 * [3. Rastreig Facial](3-Rastreo-Facial-ca)
 * [4. Interactivitat i Animació](4-Interactividad-y-Animacion-ca)
-* [5. Publicació del Projecte](5-Publicacion-del-Proyecto-ca)
 
 ## 3. Articles de Realitat Virtual
 * [El continu de la realitat mixta](El-continu-de-la-realitat-mixta-ca)
@@ -67,6 +67,7 @@
 * [Entities](aframe-5-entitats-en)
 * [Links](aframe-6-link-en)
 * [Iframe](aframe-7-iframe-en)
+* [Publishing](aframe-8-publicacio-en)
 
 ## 2. MindAR Tutorial
 * [MindAR Home](Home-en)
@@ -74,7 +75,6 @@
 * [2. Image Tracking](2-Rastreo-de-Imagenes-en)
 * [3. Face Tracking](3-Rastreo-Facial-en)
 * [4. Interactivity and Animation](4-Interactividad-y-Animacion-en)
-* [5. Project Publishing](5-Publicacion-del-Proyecto-en)
 
 ## 3. Virtual Reality Articles
 * [The mixed reality continuum](El-continu-de-la-realitat-mixta-en)

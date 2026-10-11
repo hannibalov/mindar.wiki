@@ -53,5 +53,6 @@ Ara el teu model 3D actuarà com un botó virtual! Pots utilitzar la mateixa lò
 
 ---
 
-➡️ **[Següent: 5. Publicació del Projecte](5-Publicacion-del-Proyecto-ca)**
+🌐 **[Publicació: Publicar el Projecte (Tutorial d'A-Frame)](aframe-8-publicacio-ca)**
 ⬅️ **[Anterior: 3. Rastreig Facial](3-Rastreo-Facial-ca)**
+🏠 **[Tornar a l'Inici](Home-ca)**

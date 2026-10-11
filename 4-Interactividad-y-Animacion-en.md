@@ -53,5 +53,6 @@ Now your 3D model will act as a virtual button! You can use the same logic with 
 
 ---
 
-➡️ **[Next: 5. Publishing the Project](5-Publicacion-del-Proyecto-en)**
+🌐 **[Publishing: Publishing the Project (A-Frame Tutorial)](aframe-8-publicacio-en)**
 ⬅️ **[Previous: 3. Face Tracking](3-Rastreo-Facial-en)**
+🏠 **[Back to Home](Home-en)**
