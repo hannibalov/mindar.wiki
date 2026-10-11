@@ -2,7 +2,7 @@ Pas anterior: [<<<Animar objectes](aframe-3-animacio-ca)
 
 <h1>Interactuar amb objectes:</h1>
 
-En aquest pas interactuarem el cub creat en passos previs. Trobareu el codi sencer al repositori: https://gitlab.com/webXR/Tutorial_A-Frame_basic/blob/master/5_cursor.html
+En aquest pas interactuarem el cub creat en passos previs. Trobareu el codi sencer al repositori: https://github.com/hannibalov/mindar/blob/main/aframe/5_cursor.html
 
 La interacció que practicarem es basa en situar un punter davant del punt de vista de manera que quan explorem l'escena l'anem superposant als diferents objectes. Si l'aturem sobre un objecte provoquem un esdeveniment de tipus mouseEnter de manera que si programem l' objecte per escoltar-lo podrem engegar una acció, per exemple una animació.  
 

@@ -2,7 +2,7 @@
 
 Tener un modelo 3D estático en pantalla está bien, pero añadir animaciones y hacer que respondan cuando los tocamos convierte la experiencia en algo mucho más completo.
 
-## 4.1 Reproducir animaciones de Modelos 3D
+## 3.1 Reproducir animaciones de Modelos 3D
 
 Muchos modelos descargables `.gltf` o `.glb` vienen con animaciones incorporadas de fábrica (por ejemplo, un animal caminando, un pájaro moviendo las alas, un motor girando). En A-Frame, para reproducir estas animaciones, necesitamos importar un script adicional que maneja la línea de tiempo.
 
@@ -18,7 +18,7 @@ Luego, en el lugar de tu modelo 3D, añade el atributo `animation-mixer`:
 ```
 Con ese simple paso, si tu modelo incluye animaciones en su archivo, se empezarán a reproducir en bucle automáticamente en cuanto el objeto aparezca en escena.
 
-## 4.2 Añadir Interactividad (Hacer clic sobre los modelos)
+## 3.2 Añadir Interactividad (Hacer clic sobre los modelos)
 
 Para que el usuario pueda hacer clic con el ratón (o tocar la pantalla con el dedo en su móvil) sobre el objeto 3D virtual, necesitamos incluir un elemento llamado "raycaster". Básicamente simula un rayo invisible que sale de la cámara hasta donde tocamos para detectar qué objetos golpea.
 

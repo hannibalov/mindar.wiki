@@ -2,7 +2,7 @@ Previous step: [<<<Interaction](aframe-4-interaccio-en)
 
 <h1>Import objects:</h1>
 
-In this step, we will incorporate geometry from an external file. You can find the complete code in the repository: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/monkey03.html
+In this step, we will incorporate geometry from an external file. You can find the complete code in the repository: https://github.com/hannibalov/mindar/blob/main/aframe/monkey03.html
 
 We will likely want to add more complex objects to the scene than basic primitives allow—possibly models we created ourselves or obtained from a repository.
 

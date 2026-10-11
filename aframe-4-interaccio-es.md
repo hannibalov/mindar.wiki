@@ -2,7 +2,7 @@ Paso anterior: [<<<Animar objectes](aframe-3-animacio-es)
 
 <h1>Interactuar con objetos:</h1>
 
-En este paso interactuaremos con el cubo creado en pasos previos. Encontraréis el código entero en el repositorio: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/5_cursor.html
+En este paso interactuaremos con el cubo creado en pasos previos. Encontraréis el código entero en el repositorio: https://github.com/hannibalov/mindar/blob/main/aframe/5_cursor.html
 
 La interacción que practicaremos se basa en situar un puntero ante el punto de vista de forma que cuando exploremos la escena lo iremos superponiendo a los diferentes objetos. Si lo paramos sobre un objeto provocamos un evento de tipo mouseEnter de forma que si programamos el objeto para escucharlo podremos poner en marcha una acción, por ejemplo una animación.
 

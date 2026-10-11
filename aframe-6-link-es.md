@@ -2,7 +2,7 @@ Paso anterior: [<<<Importar objetos](aframe-5-entitats-es)
 
 <h1>Links:</h1>
 
-En este paso incorporaremos un link a una escena contenida en otro archivo .html. Encontraréis el código entero en el repositorio: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/7_link.html
+En este paso incorporaremos un link a una escena contenida en otro archivo .html. Encontraréis el código entero en el repositorio: https://github.com/hannibalov/mindar/blob/main/aframe/7_link.html
 
 Para posibilitar la navegación entre escenas, A-Frame proporciona el tag `<a-link>`, que actúa como un portal a través del cual podemos saltar a otro fichero html.
 

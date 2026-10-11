@@ -2,7 +2,7 @@ Pas anterior: [<<<Incorporar recursos](aframe-2-assets-ca)
 
 <h1>Animar objectes:</h1>
 
-En aquest pas animarem el cub creat abans. Trobareu el codi sencer al repositori: https://gitlab.com/webXR/Tutorial_A-Frame_basic/blob/master/4_animation.html
+En aquest pas animarem el cub creat abans. Trobareu el codi sencer al repositori: https://github.com/hannibalov/mindar/blob/main/aframe/4_animation.html
 
 Incorporem dins del tag `<a-box>`, que ja hem usat al pas anterior, el component `animation` on podem concretar quin tipus transformació volem efectuar (en aquest cas modificar l'escala) i definir altres paràmetres. En aquest cas estem definint una animació que fa créixer l'objecte des de l'escala inicial (podem veure al tag `<a-box>` que és 2 en cada eix) fins al valor 2.2 (`to="2.2 2.2 2.2"`), que un cop arriba al seu màxim es va alternant amb una animació de retorn al valor inicial (`direction="alternate"`), amb una durada de 1000 milisegons (`dur="1000"`) i que es repeteix infinitament (``loop="true"``):
 

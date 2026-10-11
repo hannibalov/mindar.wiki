@@ -2,7 +2,7 @@ Paso anterior: [<<<Preparación del entorno](aframe-0-entorn-es)
 
 <h1>Escena:</h1>
 
-En este primer paso nos limitaremos a crear una escena, dotarla de un entorno predefinido y añadirle un texto. Encontraréis el código entero en el repositorio: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/1_environment.html
+En este primer paso nos limitaremos a crear una escena, dotarla de un entorno predefinido y añadirle un texto. Encontraréis el código entero en el repositorio: https://github.com/hannibalov/mindar/blob/main/aframe/1_environment.html
 
 Partimos de una estructura típica de documento HTML dividida en HEAD y BODY que podemos editar con cualquier editor de texto plano y que guardaremos como un documento nuevo con extensión .html:
 

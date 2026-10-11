@@ -2,7 +2,7 @@ Pas anterior: [<<<Links](aframe-6-link-ca)
 
 <h1>Ús d'iframe:</h1>
 
-En aquest pas mostrem un exemple de com incorporar una escena externa A-Frame dins d'una pàgina web html convencional mitjançant l'ús del tag `<iframe>`. Podeu trobar el codi al repositori: https://gitlab.com/webXR/Tutorial_A-Frame_basic/blob/master/8_iframe.html
+En aquest pas mostrem un exemple de com incorporar una escena externa A-Frame dins d'una pàgina web html convencional mitjançant l'ús del tag `<iframe>`. Podeu trobar el codi al repositori: https://github.com/hannibalov/mindar/blob/main/aframe/8_iframe.html
 
 Aquesta explicació dona per fet que qui la llegeix coneix CSS, HTML i JavaScript.
 

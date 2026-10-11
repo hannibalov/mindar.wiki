@@ -2,7 +2,7 @@
 
 Having a static 3D model on screen is fine, but adding animations and making them respond when we touch them turns the experience into something much more complete.
 
-## 4.1 Playing 3D Model animations
+## 3.1 Playing 3D Model animations
 
 Many downloadable `.gltf` or `.glb` models come with built-in animations (for example, a walking animal, a bird flapping its wings, a spinning motor). In A-Frame, to play these animations, we need to import an additional script that handles the timeline.
 
@@ -18,7 +18,7 @@ Then, in the place of your 3D model, add the `animation-mixer` attribute:
 ```
 With that simple step, if your model includes animations in its file, they will start looping automatically as soon as the object appears in the scene.
 
-## 4.2 Adding Interactivity (Clicking on models)
+## 3.2 Adding Interactivity (Clicking on models)
 
 For the user to be able to click with the mouse (or touch the screen with their finger on mobile) on the virtual 3D object, we need to include an element called "raycaster". It basically simulates an invisible ray shooting out from the camera to where we touch to detect which objects it hits.
 

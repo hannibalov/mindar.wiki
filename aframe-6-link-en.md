@@ -2,7 +2,7 @@ Previous step: [<<<Import objects](aframe-5-entitats-en)
 
 <h1>Links:</h1>
 
-In this step, we will add a link to a scene contained in another .html file. You can find the complete code in the repository: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/7_link.html
+In this step, we will add a link to a scene contained in another .html file. You can find the complete code in the repository: https://github.com/hannibalov/mindar/blob/main/aframe/7_link.html
 
 To enable navigation between scenes, A-Frame provides the `<a-link>` tag, which acts as a portal through which we can jump to another HTML file.
 

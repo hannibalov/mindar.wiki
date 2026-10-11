@@ -2,7 +2,7 @@ Pas anterior: [<<<Interaccionar amb objectes](aframe-4-interaccio-ca)
 
 <h1>Importar objectes:</h1>
 
-En aquest pas incorporarem una geometria des d'un arxiu extern. Trobareu el codi sencer al repositori: https://gitlab.com/webXR/Tutorial_A-Frame_basic/blob/master/monkey03.html
+En aquest pas incorporarem una geometria des d'un arxiu extern. Trobareu el codi sencer al repositori: https://github.com/hannibalov/mindar/blob/main/aframe/monkey03.html
 
 Segurament voldrem incorporar a l'escena objectes més complexos que els que permeten les primitives, possiblement modelats per nosaltres mateixos o reaprofitats d'algun repositori. 
 

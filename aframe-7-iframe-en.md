@@ -2,7 +2,7 @@ Previous step: [<<<Links](aframe-6-link-en)
 
 <h1>Using iframe:</h1>
 
-In this step, we show an example of how to embed an external A-Frame scene into a conventional HTML web page using the `<iframe>` tag. You can find the code in the repository: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/8_iframe.html
+In this step, we show an example of how to embed an external A-Frame scene into a conventional HTML web page using the `<iframe>` tag. You can find the code in the repository: https://github.com/hannibalov/mindar/blob/main/aframe/8_iframe.html
 
 This explanation assumes the reader is familiar with CSS, HTML, and JavaScript.
 

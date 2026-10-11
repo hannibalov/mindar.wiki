@@ -2,7 +2,7 @@ Previous step: [<<<Animation](aframe-3-animacio-en)
 
 <h1>Interact with objects:</h1>
 
-In this step, we will interact with the cube created in previous steps. You can find the complete code in the repository: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/5_cursor.html
+In this step, we will interact with the cube created in previous steps. You can find the complete code in the repository: https://github.com/hannibalov/mindar/blob/main/aframe/5_cursor.html
 
 The interaction we will implement consists of placing a pointer in front of the camera viewpoint so that as we explore the scene, we hover over different objects. If we hover over an object, we trigger a mouseEnter event, allowing us to start an action, such as an animation, if the object is configured to listen for it.
 

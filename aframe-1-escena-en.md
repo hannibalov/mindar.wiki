@@ -2,7 +2,7 @@ Previous step: [<<<Environment Setup](aframe-0-entorn-en)
 
 <h1>Scene:</h1>
 
-In this first step, we will create a scene, configure a predefined environment, and add some text. You can find the complete code in the repository: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/1_environment.html
+In this first step, we will create a scene, configure a predefined environment, and add some text. You can find the complete code in the repository: https://github.com/hannibalov/mindar/blob/main/aframe/1_environment.html
 
 We start from a typical HTML document structure divided into HEAD and BODY that we can edit with any plain text editor and save as a new file with the .html extension:
 
