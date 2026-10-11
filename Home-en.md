@@ -17,13 +17,12 @@ With **MindAR and web technologies**:
 ## What will you learn in this tutorial?
 This tutorial is specifically designed so that you can start from scratch (without knowing how to use Unity). We will guide you step by step through:
 
-1. **Environment Setup:** How to configure your computer with the necessary free tools.
-2. **Image Tracking:** Making a 3D model appear when pointing the camera at a poster or card.
-3. **Face Tracking:** Placing virtual objects like glasses, hats, or masks on your face using your webcam.
-4. **Interactivity:** Bringing the experience to life by adding basic animations and events that respond on click.
+1. **Image Tracking:** Making a 3D model appear when pointing the camera at a poster or card.
+2. **Face Tracking:** Placing virtual objects like glasses, hats, or masks on your face using your webcam.
+3. **Interactivity and Animation:** Bringing the experience to life by adding basic animations and events that respond on click.
 
-*(To upload and share your project online, check the [publishing guide in the A-Frame tutorial](aframe-8-publicacio-en)).*
+*(For the initial setup of development tools like VS Code and Live Server, check the [environment setup in the A-Frame tutorial](aframe-0-entorn-en). And to upload and share your project online, check the [A-Frame publishing guide](aframe-8-publicacio-en)).*
 
 If you are ready, let's get started!
 
-➡️ **[Next: 1. Environment Setup](1-Preparacion-del-Entorno-en)**
+➡️ **[Next: 1. Image Tracking](1-Rastreo-de-Imagenes-en)**

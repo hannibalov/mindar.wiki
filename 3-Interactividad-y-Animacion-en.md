@@ -1,4 +1,4 @@
-# 4. Interactivity and Animation
+# 3. Interactivity and Animation
 
 Having a static 3D model on screen is fine, but adding animations and making them respond when we touch them turns the experience into something much more complete.
 
@@ -54,5 +54,5 @@ Now your 3D model will act as a virtual button! You can use the same logic with 
 ---
 
 🌐 **[Publishing: Publishing the Project (A-Frame Tutorial)](aframe-8-publicacio-en)**
-⬅️ **[Previous: 3. Face Tracking](3-Rastreo-Facial-en)**
+⬅️ **[Previous: 2. Face Tracking](2-Rastreo-Facial-en)**
 🏠 **[Back to Home](Home-en)**

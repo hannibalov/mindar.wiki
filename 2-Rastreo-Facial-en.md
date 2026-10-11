@@ -1,4 +1,4 @@
-# 3. Face Tracking
+# 2. Face Tracking
 
 Face Tracking detects our face using the front camera and allows us to add accessories, masks, or visual effects attached to different parts of our face, very similar to Instagram or Snapchat filters.
 
@@ -60,5 +60,5 @@ Just like with images, we can import a `.glb` model (for example, downloaded 3D 
 
 ---
 
-➡️ **[Next: 4. Interactivity and Animation](4-Interactividad-y-Animacion-en)**
-⬅️ **[Previous: 2. Image Tracking](2-Rastreo-de-Imagenes-en)**
+➡️ **[Next: 3. Interactivity and Animation](3-Interactividad-y-Animacion-en)**
+⬅️ **[Previous: 1. Image Tracking](1-Rastreo-de-Imagenes-en)**

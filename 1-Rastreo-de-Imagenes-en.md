@@ -1,4 +1,4 @@
-# 2. Image Tracking and Target Selection
+# 1. Image Tracking and Target Selection
 
 Since you already know A-Frame, the web code part for image tracking will be very easy for you. However, the **biggest challenge** in any Image Tracking project is not the code, but **choosing the right image** (the *Target*).
 
@@ -73,5 +73,5 @@ Open this file with your local server, point the camera at your physical image, 
 
 ---
 
-➡️ **[Next: 3. Face Tracking](3-Rastreo-Facial-en)**
-⬅️ **[Previous: 1. Environment Setup](1-Preparacion-del-Entorno-en)**
+➡️ **[Next: 2. Face Tracking](2-Rastreo-Facial-en)**
+⬅️ **[Previous: Home](Home-en)**

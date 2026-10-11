@@ -1,4 +1,4 @@
-# 3. Rastreig Facial (Face Tracking)
+# 2. Rastreig Facial (Face Tracking)
 
 El Face Tracking detecta el nostre rostre a través de la càmera frontal i ens permet afegir accessoris, màscares o efectes visuals fixats a diferents parts de la nostra cara de forma molt similar als filtres d'Instagram o Snapchat.
 
@@ -60,5 +60,5 @@ Igual que a les imatges, podem importar un model `.glb` (per exemple, unes uller
 
 ---
 
-➡️ **[Següent: 4. Interactivitat i Animació](4-Interactividad-y-Animacion-ca)**
-⬅️ **[Anterior: 2. Rastreig d'Imatges](2-Rastreo-de-Imagenes-ca)**
+➡️ **[Següent: 3. Interactivitat i Animació](3-Interactividad-y-Animacion-ca)**
+⬅️ **[Anterior: 1. Rastreig d'Imatges](1-Rastreo-de-Imagenes-ca)**

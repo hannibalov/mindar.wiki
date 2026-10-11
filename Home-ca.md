@@ -17,13 +17,12 @@ Amb **MindAR i tecnologies web**:
 ## Què aprendràs en aquest tutorial?
 Aquest tutorial està dissenyat específicament perquè puguis començar de zero (sense saber fer servir Unity). Et guiarem pas a pas a través de:
 
-1. **Preparació de l'Entorn:** Com configurar el teu ordinador amb les eines gratuïtes necessàries.
-2. **Rastreig d'Imatges:** Fer que un model 3D aparegui en apuntar la càmera cap a un pòster o targeta.
-3. **Rastreig Facial:** Col·locar objectes virtuals com ulleres, barrets o màscares sobre el teu rostre fent servir la teva webcam.
-4. **Interactivitat:** Donar vida a l'experiència afegint animacions bàsiques i esdeveniments que responguin en fer clic.
+1. **Rastreig d'Imatges:** Fer que un model 3D aparegui en apuntar la càmera cap a un pòster o targeta.
+2. **Rastreig Facial:** Col·locar objectes virtuals com ulleres, barrets o màscares sobre el teu rostre fent servir la teva webcam.
+3. **Interactivitat i Animació:** Donar vida a l'experiència afegint animacions bàsiques i esdeveniments que responguin en fer clic.
 
-*(Per pujar i compartir el teu projecte a internet, consulta la [guia de publicació del tutorial d'A-Frame](aframe-8-publicacio-ca)).*
+*(Per a la configuració inicial d'eines com VS Code i Live Server, consulta la [preparació de l'entorn al tutorial d'A-Frame](aframe-0-entorn-ca). I per pujar i compartir el teu projecte a internet, consulta la [guia de publicació d'A-Frame](aframe-8-publicacio-ca)).*
 
 Si estàs a punt, comencem!
 
-➡️ **[Següent: 1. Preparació de l'Entorn](1-Preparacion-del-Entorno-ca)**
+➡️ **[Següent: 1. Rastreig d'Imatges](1-Rastreo-de-Imagenes-ca)**

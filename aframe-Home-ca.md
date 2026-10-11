@@ -1,4 +1,5 @@
 <h1>Tutorial d'iniciació a A-Frame</h1>
+* [Preparació de l'entorn](aframe-0-entorn-ca)
 * [Escena](aframe-1-escena-ca)
 * [Incorporar recursos](aframe-2-assets-ca)
 * [Animar objectes](aframe-3-animacio-ca)
@@ -13,5 +14,3 @@ A-Frame és un framework obert originalment desenvolupat per Mozilla com a part 
 Podeu ampliar informació sobre A-Frame a: https://aframe.io/
 
 On a més de tutorials i recursos també trobareu molt exemples: https://aframe.io/examples/showcase/helloworld/
-
-![toMonkey](/uploads/e63c32c0054956afe4b384e765353e48/toMonkey.png)

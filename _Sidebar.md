@@ -2,6 +2,7 @@
 
 ## 1. Tutorial A-Frame
 * [Home A-Frame](aframe-Home-es)
+* [Preparación del entorno](aframe-0-entorn-es)
 * [Escena](aframe-1-escena-es)
 * [Assets](aframe-2-assets-es)
 * [Animación](aframe-3-animacio-es)
@@ -13,10 +14,9 @@
 
 ## 2. Tutorial MindAR
 * [Inicio MindAR](Home-es)
-* [1. Preparación del Entorno](1-Preparacion-del-Entorno-es)
-* [2. Rastreo de Imágenes](2-Rastreo-de-Imagenes-es)
-* [3. Rastreo Facial](3-Rastreo-Facial-es)
-* [4. Interactividad y Animación](4-Interactividad-y-Animacion-es)
+* [1. Rastreo de Imágenes](1-Rastreo-de-Imagenes-es)
+* [2. Rastreo Facial](2-Rastreo-Facial-es)
+* [3. Interactividad y Animación](3-Interactividad-y-Animacion-es)
 
 ## 3. Artículos de Realidad Virtual
 * [El continuo de la realidad mixta](El-continu-de-la-realitat-mixta-es)
@@ -31,6 +31,7 @@
 
 ## 1. Tutorial A-Frame
 * [Home A-Frame](aframe-Home-ca)
+* [Preparació de l'entorn](aframe-0-entorn-ca)
 * [Escena](aframe-1-escena-ca)
 * [Assets](aframe-2-assets-ca)
 * [Animació](aframe-3-animacio-ca)
@@ -42,10 +43,9 @@
 
 ## 2. Tutorial MindAR
 * [Inici MindAR](Home-ca)
-* [1. Preparació de l'Entorn](1-Preparacion-del-Entorno-ca)
-* [2. Rastreig d'Imatges](2-Rastreo-de-Imagenes-ca)
-* [3. Rastreig Facial](3-Rastreo-Facial-ca)
-* [4. Interactivitat i Animació](4-Interactividad-y-Animacion-ca)
+* [1. Rastreig d'Imatges](1-Rastreo-de-Imagenes-ca)
+* [2. Rastreig Facial](2-Rastreo-Facial-ca)
+* [3. Interactivitat i Animació](3-Interactividad-y-Animacion-ca)
 
 ## 3. Articles de Realitat Virtual
 * [El continu de la realitat mixta](El-continu-de-la-realitat-mixta-ca)
@@ -60,6 +60,7 @@
 
 ## 1. A-Frame Tutorial
 * [Home A-Frame](aframe-Home-en)
+* [Environment Setup](aframe-0-entorn-en)
 * [Scene](aframe-1-escena-en)
 * [Assets](aframe-2-assets-en)
 * [Animation](aframe-3-animacio-en)
@@ -71,10 +72,9 @@
 
 ## 2. MindAR Tutorial
 * [MindAR Home](Home-en)
-* [1. Environment Setup](1-Preparacion-del-Entorno-en)
-* [2. Image Tracking](2-Rastreo-de-Imagenes-en)
-* [3. Face Tracking](3-Rastreo-Facial-en)
-* [4. Interactivity and Animation](4-Interactividad-y-Animacion-en)
+* [1. Image Tracking](1-Rastreo-de-Imagenes-en)
+* [2. Face Tracking](2-Rastreo-Facial-en)
+* [3. Interactivity and Animation](3-Interactividad-y-Animacion-en)
 
 ## 3. Virtual Reality Articles
 * [The mixed reality continuum](El-continu-de-la-realitat-mixta-en)

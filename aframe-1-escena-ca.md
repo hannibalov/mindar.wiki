@@ -1,4 +1,4 @@
-**[<<<Retorn a l'índex](https://gitlab.com/webXR/Tutorial_A-Frame_basic/wikis/home)**
+Pas anterior: [<<<Preparació de l'entorn](aframe-0-entorn-ca)
 
 <h1>Escena:</h1>
 

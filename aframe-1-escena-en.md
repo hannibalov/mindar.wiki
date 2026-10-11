@@ -1,4 +1,4 @@
-**[<<<Back to index](aframe-Home-en)**
+Previous step: [<<<Environment Setup](aframe-0-entorn-en)
 
 <h1>Scene:</h1>
 

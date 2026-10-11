@@ -1,4 +1,4 @@
-# 3. Rastreo Facial (Face Tracking)
+# 2. Rastreo Facial (Face Tracking)
 
 El Face Tracking detecta nuestro rostro a través de la cámara frontal y nos permite añadir accesorios, máscaras, o efectos visuales fijados a distintas partes de nuestra cara de forma muy similar a los filtros de Instagram o Snapchat.
 
@@ -60,5 +60,5 @@ Al igual que en las imágenes, podemos importar un modelo `.glb` (por ejemplo, u
 
 ---
 
-➡️ **[Siguiente: 4. Interactividad y Animación](4-Interactividad-y-Animacion)**
-⬅️ **[Anterior: 2. Rastreo de Imágenes](2-Rastreo-de-Imagenes)**
+➡️ **[Siguiente: 3. Interactividad y Animación](3-Interactividad-y-Animacion-es)**
+⬅️ **[Anterior: 1. Rastreo de Imágenes](1-Rastreo-de-Imagenes-es)**

@@ -1,4 +1,4 @@
-# 4. Interactivitat i Animació
+# 3. Interactivitat i Animació
 
 Tenir un model 3D estàtic a la pantalla està bé, però afegir animacions i fer que responguin quan els toquem converteix l'experiència en una cosa molt més completa.
 
@@ -54,5 +54,5 @@ Ara el teu model 3D actuarà com un botó virtual! Pots utilitzar la mateixa lò
 ---
 
 🌐 **[Publicació: Publicar el Projecte (Tutorial d'A-Frame)](aframe-8-publicacio-ca)**
-⬅️ **[Anterior: 3. Rastreig Facial](3-Rastreo-Facial-ca)**
+⬅️ **[Anterior: 2. Rastreig Facial](2-Rastreo-Facial-ca)**
 🏠 **[Tornar a l'Inici](Home-ca)**

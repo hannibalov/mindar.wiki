@@ -1,6 +1,7 @@
 <h1>Tutorial de iniciación a A-Frame</h1>
 
 
+* [Preparación del entorno](aframe-0-entorn-es)
 * [Escena](aframe-1-escena-es)
 * [Incorporar recursos](aframe-2-assets-es)
 * [Animar objetos](aframe-3-animacio-es)

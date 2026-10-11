@@ -1,4 +1,4 @@
-# 2. Rastreig d'Imatges i Selecció del Target
+# 1. Rastreig d'Imatges i Selecció del Target
 
 Atès que ja coneixes A-Frame, la part del codi web per al rastreig d'imatges et resultarà molt senzilla. No obstant això, el **major repte** en qualsevol projecte d'Image Tracking no és el codi, sinó **triar la imatge correcta** (el *Target*).
 
@@ -73,5 +73,5 @@ Obre aquest arxiu amb el teu servidor local, apunta la càmera a la teva imatge 
 
 ---
 
-➡️ **[Següent: 3. Rastreig Facial](3-Rastreo-Facial-ca)**
-⬅️ **[Anterior: 1. Preparació de l'Entorn](1-Preparacion-del-Entorno-ca)**
+➡️ **[Següent: 2. Rastreig Facial](2-Rastreo-Facial-ca)**
+⬅️ **[Anterior: Inici](Home-ca)**

@@ -1,4 +1,4 @@
-# 4. Interactividad y Animación
+# 3. Interactividad y Animación
 
 Tener un modelo 3D estático en pantalla está bien, pero añadir animaciones y hacer que respondan cuando los tocamos convierte la experiencia en algo mucho más completo.
 
@@ -54,5 +54,5 @@ Para que el usuario pueda hacer clic con el ratón (o tocar la pantalla con el d
 ---
 
 🌐 **[Publicación: Publicar el Proyecto (Tutorial A-Frame)](aframe-8-publicacio-es)**
-⬅️ **[Anterior: 3. Rastreo Facial](3-Rastreo-Facial-es)**
+⬅️ **[Anterior: 2. Rastreo Facial](2-Rastreo-Facial-es)**
 🏠 **[Volver al Inicio](Home-es)**

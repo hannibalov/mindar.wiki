@@ -1,5 +1,6 @@
 <h1>Getting Started with A-Frame Tutorial</h1>
 
+* [Environment Setup](aframe-0-entorn-en)
 * [Scene](aframe-1-escena-en)
 * [Assets](aframe-2-assets-en)
 * [Animation](aframe-3-animacio-en)
@@ -14,5 +15,3 @@ A-Frame is an open-source framework originally developed by Mozilla as part of t
 You can find more information about A-Frame at: https://aframe.io/
 
 In addition to tutorials and resources, you will also find many examples: https://aframe.io/examples/showcase/helloworld/
-
-![toMonkey](/uploads/e63c32c0054956afe4b384e765353e48/toMonkey.png)

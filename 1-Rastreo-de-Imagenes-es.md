@@ -1,4 +1,4 @@
-# 2. Rastreo de Imágenes y Selección del Target
+# 1. Rastreo de Imágenes y Selección del Target
 
 Dado que ya conoces A-Frame, la parte del código web para el rastreo de imágenes te resultará muy sencilla. Sin embargo, el **mayor desafío** en cualquier proyecto de Image Tracking no es el código, sino **elegir la imagen correcta** (el *Target*).
 
@@ -73,5 +73,5 @@ Abre este archivo con tu servidor local, apunta la cámara a tu imagen física, 
 
 ---
 
-➡️ **[Siguiente: 3. Rastreo Facial](3-Rastreo-Facial)**
-⬅️ **[Anterior: 1. Preparación del Entorno](1-Preparacion-del-Entorno)**
+➡️ **[Siguiente: 2. Rastreo Facial](2-Rastreo-Facial-es)**
+⬅️ **[Anterior: Inicio](Home-es)**

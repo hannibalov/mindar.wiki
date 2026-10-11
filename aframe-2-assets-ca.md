@@ -3,7 +3,7 @@ Pas anterior: [<<<Escena](aframe-1-escena-ca)
 <h1>Incorporar recursos (assets):</h1>
 
 En aquest segon pas crearem un recurs de textura i una forma primitiva on aplicar-lo. Trobareu el codi sencer al repositori: https://gitlab.com/webXR/Tutorial_A-Frame_basic/blob/master/3_assets.html
-També trobareu l'arxiu d'imatge usat, un PNG de 1024x1024 píxels.
+En aquest repositori també hi trobareu l'arxiu d'imatge d'exemple usat (`oxid.png`), tot i que podeu fer servir qualsevol imatge del vostre ordinador col·locant-la al vostre projecte o a la carpeta `assets/`.
 
 Per incorporar nous recursos a l'escena, per exemple imatges per texturar objectes, usem el tag `<a-assets>` dins del tal tag `<a-scene>` de la forma següent:
 
