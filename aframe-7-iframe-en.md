@@ -14,7 +14,7 @@ In the following code, we added some CSS styles and basic HTML structure to size
 
 Additionally, since the A-Frame scene shows the goggles icon and we do not want fullscreen mode or stereoscopic view to load inside the iframe, we superimposed a `<div>` like this:
 
-`<div id="go" onClick="javascript:document.location='2_box.html'"></div>`
+`<div id="go" onclick="window.location.href='2_box.html'"></div>`
 
 We styled `#go` so that the `<div>` becomes a small semi-transparent rectangle over the icon, so clicking it directly opens the HTML file containing the scene in the browser window.
 
@@ -65,7 +65,7 @@ We styled `#go` so that the `<div>` becomes a small semi-transparent rectangle o
 		</div>
 		<div id="VRarea">
 			<iframe id="vr1" src="2_box.html"></iframe>
-			<div id="go" onClick="javascript:document.location='2_box.html'"></div>
+			<div id="go" onclick="window.location.href='2_box.html'"></div>
 		</div>
 		<div id="footer">
 			<p>Click on the goggles to enter</p>

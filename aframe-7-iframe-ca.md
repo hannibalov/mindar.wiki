@@ -14,7 +14,7 @@ En el codi següent hem afegit uns quants estils CSS i una mica d'estructura HTM
 
 Addicionalment, atès que l'escena A-Frame mostra la icona de les ulleres i no volem que el mode pantalla sencera o el de visió estereoscòpica es carreguin dins de l'iframe, hem superposat un `<div>` així:
 
-`<div id="go" onClick="javascript:document.location='2_box.html'"></div>`
+`<div id="go" onclick="window.location.href='2_box.html'"></div>`
 
 Hem definit l'estil `#go` de manera que el `<div>` esdevé un petit rectangle semitransparent damunt de la icona, de manera que quan cliquem al damunt carreguem directament a la finestra del navegador l'arxiu html que conté l'escena.
 
@@ -65,7 +65,7 @@ Hem definit l'estil `#go` de manera que el `<div>` esdevé un petit rectangle se
 		</div>
 		<div id="VRarea">
 			<iframe id="vr1" src="2_box.html"></iframe>
-			<div id="go" onClick="javascript:document.location='2_box.html'"></div>
+			<div id="go" onclick="window.location.href='2_box.html'"></div>
 		</div>
 		<div id="footer">
 			<p>Cliqueu les ulleres per entrar-hi</p>
