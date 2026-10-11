@@ -33,6 +33,8 @@ Para organizar adecuadamente tus proyectos con A-Frame, es recomendable mantener
 - `index.html` (tu archivo principal con la escena de A-Frame)
 - `assets/` (carpeta donde guardarás texturas, imágenes y modelos 3D)
 
+Puedes encontrar todos los recursos y modelos utilizados a lo largo de este tutorial listos para descargar en la carpeta [assets/ del repositorio](https://github.com/hannibalov/mindar/tree/main/assets), así como los ejemplos completos montados en la carpeta [aframe/](https://github.com/hannibalov/mindar/tree/main/aframe).
+
 ---
 
 **Próximo paso:** [Escena>>>](aframe-1-escena-es)

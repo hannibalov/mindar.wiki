@@ -6,7 +6,7 @@ In this step, we will add a link to a scene contained in another .html file. You
 
 To enable navigation between scenes, A-Frame provides the `<a-link>` tag, which acts as a portal through which we can jump to another HTML file.
 
-This tag allows you to define the target HTML file's URL, the image to display, and its position, among other properties. To use an image, add a new `<img>` tag to the `<a-assets>` section.
+This tag allows you to define the target HTML file's URL, the image to display, and its position, among other properties. To use an image, add a new `<img>` tag to the `<a-assets>` section. In this example, we use the texture [oxid.png](https://github.com/hannibalov/mindar/blob/main/assets/oxid.png) for the box and the image [toMonkey.png](https://github.com/hannibalov/mindar/blob/main/assets/toMonkey.png) for the portal preview.
 
 The scene code looks like this:
 

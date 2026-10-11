@@ -8,7 +8,7 @@ Para posibilitar la navegación entre escenas, A-Frame proporciona el tag `<a-li
 
 ``
 
-Este tag permite definir la url del fichero html de destino, la imagen que queremos usar y su posición, entre otros. Para usar una imagen hay que incorporar a la parte de `<a-assets>` un nuevo tag `<img>`.
+Este tag permite definir la url del fichero html de destino, la imagen que queremos usar y su posición, entre otros. Para usar una imagen hay que incorporar a la parte de `<a-assets>` un nuevo tag `<img>`. En este ejemplo usamos la textura [oxid.png](https://github.com/hannibalov/mindar/blob/main/assets/oxid.png) para la caja y la imagen [toMonkey.png](https://github.com/hannibalov/mindar/blob/main/assets/toMonkey.png) para la vista previa del portal.
 
 El código de la escena quedaría así:
 

@@ -6,7 +6,7 @@ En aquest pas incorporarem una geometria des d'un arxiu extern. Trobareu el codi
 
 Segurament voldrem incorporar a l'escena objectes més complexos que els que permeten les primitives, possiblement modelats per nosaltres mateixos o reaprofitats d'algun repositori. 
 
-Podem modelar amb qualsevol programa de 3D sempre i quan exportem en un format compatible amb A-Frame. En aquest exemple hem usat una geometria generada amb el programa Blender. Al repositori trobareu l'arxiu en format d'edició .blend, però també la versió exportada a format .obj i l'arxiu adjunt de dades amb extensió .mtl, que són els dos arxius que usarà A-Frame, a més de l'arxiu d'imatge per a les textures.
+Podem modelar amb qualsevol programa de 3D sempre i quan exportem en un format compatible amb A-Frame. En aquest exemple hem usat una geometria generada amb el programa Blender. Al repositori trobareu l'arxiu en format d'edició .blend ([monkey03.blend](https://github.com/hannibalov/mindar/blob/main/assets/monkey03.blend)), però també la versió exportada a format .obj ([monkey03.obj](https://github.com/hannibalov/mindar/blob/main/assets/monkey03.obj)) i l'arxiu adjunt de dades amb extensió .mtl ([monkey03.mtl](https://github.com/hannibalov/mindar/blob/main/assets/monkey03.mtl)), que són els dos arxius que usarà A-Frame, a més de l'arxiu d'imatge per a les textures ([granit.jpg](https://github.com/hannibalov/mindar/blob/main/assets/granit.jpg)).
 
 L'arxiu .obj conté la descripció de la geometria, mentre que l'arxiu .mtl conté una definició dels materials, inclosa la referència a l'arxiu d'imatge per a les textures que hem usat, en el nostre cas un jpg.
 

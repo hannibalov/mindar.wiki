@@ -33,6 +33,8 @@ To keep your A-Frame projects organized, we suggest maintaining a clean folder l
 - `index.html` (your main file containing the A-Frame scene)
 - `assets/` (subfolder where you will store textures, images, and 3D models)
 
+You can find all assets and 3D models used throughout this tutorial ready to download in the [assets/ folder of the repository](https://github.com/hannibalov/mindar/tree/main/assets), as well as complete working examples in the [aframe/ folder](https://github.com/hannibalov/mindar/tree/main/aframe).
+
 ---
 
 **Next step:** [Scene>>>](aframe-1-escena-en)

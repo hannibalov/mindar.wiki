@@ -14,3 +14,5 @@ A-Frame és un framework obert originalment desenvolupat per Mozilla com a part 
 Podeu ampliar informació sobre A-Frame a: https://aframe.io/
 
 On a més de tutorials i recursos també trobareu molt exemples: https://aframe.io/examples/showcase/helloworld/
+
+![Escena d'exemple amb Suzanne](https://raw.githubusercontent.com/hannibalov/mindar/main/assets/toMonkey.png)

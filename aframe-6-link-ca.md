@@ -8,7 +8,7 @@ Per possibilitar la navegació entre escenes, A-Frame proporciona el tag `<a-lin
 
 `<a-link href="monkey03.html" title="go to monkey" image="#boxTexture2" peekMode="false" position="-2 2 -3"></a-link>`
 
-Aquest tag permet definir la url del fitxer html de destí, la imatge que volem usar i la seva posició, entre d'altres. Per usar una imatge cal incorporar a la part d' `<a-assets>` un nou tag `<img>`.
+Aquest tag permet definir la url del fitxer html de destí, la imatge que volem usar i la seva posició, entre d'altres. Per usar una imatge cal incorporar a la part d' `<a-assets>` un nou tag `<img>`. En aquest exemple fem servir la textura [oxid.png](https://github.com/hannibalov/mindar/blob/main/assets/oxid.png) per a la caixa i la imatge [toMonkey.png](https://github.com/hannibalov/mindar/blob/main/assets/toMonkey.png) per a la vista prèvia del portal.
 
 El codi de l'escena quedaria així:
 

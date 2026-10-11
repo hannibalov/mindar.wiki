@@ -33,6 +33,8 @@ Per organitzar adequadament els teus projectes amb A-Frame, és recomanable mant
 - `index.html` (el teu fitxer principal amb l'escena d'A-Frame)
 - `assets/` (carpeta on desaràs textures, imatges i models 3D)
 
+Pots trobar tots els recursos i models utilitzats al llarg d'aquest tutorial a punt per descarregar a la carpeta [assets/ del repositori](https://github.com/hannibalov/mindar/tree/main/assets), així com els exemples complets muntats a la carpeta [aframe/](https://github.com/hannibalov/mindar/tree/main/aframe).
+
 ---
 
 **Proper pas:** [Escena>>>](aframe-1-escena-ca)

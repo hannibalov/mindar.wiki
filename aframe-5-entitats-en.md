@@ -6,7 +6,7 @@ In this step, we will incorporate geometry from an external file. You can find t
 
 We will likely want to add more complex objects to the scene than basic primitives allow—possibly models we created ourselves or obtained from a repository.
 
-We can model using any 3D software as long as we export to a format compatible with A-Frame. In this example, we used geometry created in Blender. In the repository, you will find the file in .blend editing format, as well as the exported .obj format and the accompanying material data file with the .mtl extension. These two files, along with the texture image file, are what A-Frame will use.
+We can model using any 3D software as long as we export to a format compatible with A-Frame. In this example, we used geometry created in Blender. In the repository, you will find the file in .blend editing format ([monkey03.blend](https://github.com/hannibalov/mindar/blob/main/assets/monkey03.blend)), as well as the exported .obj format ([monkey03.obj](https://github.com/hannibalov/mindar/blob/main/assets/monkey03.obj)) and the accompanying material data file with the .mtl extension ([monkey03.mtl](https://github.com/hannibalov/mindar/blob/main/assets/monkey03.mtl)). These two files, along with the texture image file ([granit.jpg](https://github.com/hannibalov/mindar/blob/main/assets/granit.jpg)), are what A-Frame will use.
 
 The .obj file contains the geometry description, while the .mtl file contains material definitions, including the reference to the image file used for textures—in our case, a JPG.
 

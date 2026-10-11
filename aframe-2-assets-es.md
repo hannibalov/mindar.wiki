@@ -3,7 +3,7 @@ Paso anterior: [<<<Escena](aframe-1-escena-es)
 <h1>Incorporar recursos (assets):</h1>
 
 En este segundo paso crearemos un recurso de textura y una forma primitiva donde aplicarlo. Encontraréis el código entero en el repositorio: https://github.com/hannibalov/mindar/blob/main/aframe/3_assets.html
-En dicho repositorio también encontraréis el archivo de imagen de ejemplo usado (`oxid.png`), aunque podéis usar cualquier imagen de vuestro ordenador colocándola en vuestro proyecto o en la carpeta `assets/`.
+En dicho repositorio también encontraréis el archivo de imagen de ejemplo usado ([oxid.png](https://github.com/hannibalov/mindar/blob/main/assets/oxid.png)), aunque podéis usar cualquier imagen de vuestro ordenador colocándola en vuestro proyecto o en la carpeta `assets/`.
 
 Para incorporar nuevos recursos a la escena, por ejemplo imágenes para texturar objetos, usamos el tag `<a-assets>` dentro del tal tag `<a-scene>` de la forma siguiente:
 

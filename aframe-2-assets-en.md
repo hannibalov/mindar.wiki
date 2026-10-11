@@ -3,7 +3,7 @@ Previous step: [<<<Scene](aframe-1-escena-en)
 <h1>Incorporating resources (assets):</h1>
 
 In this second step, we will create a texture asset and a primitive shape to apply it to. You can find the complete code in the repository: https://github.com/hannibalov/mindar/blob/main/aframe/3_assets.html
-In that repository you will also find the sample image file used (`oxid.png`), although you can use any image from your computer by placing it in your project or `assets/` folder.
+In that repository you will also find the sample image file used ([oxid.png](https://github.com/hannibalov/mindar/blob/main/assets/oxid.png)), although you can use any image from your computer by placing it in your project or `assets/` folder.
 
 To incorporate new assets into the scene, such as images to texture objects, we use the `<a-assets>` tag inside the `<a-scene>` tag as follows:
 
