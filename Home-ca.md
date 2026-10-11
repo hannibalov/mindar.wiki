@@ -1,28 +1,28 @@
-# Bienvenido al Tutorial de MindAR
+# Benvingut al Tutorial de MindAR
 
-¡Bienvenido! En este tutorial aprenderás a crear experiencias de Realidad Aumentada (AR) para la web utilizando **MindAR** y **A-Frame**. 
+Benvingut! En aquest tutorial aprendràs a crear experiències de Realitat Augmentada (AR) per a la web utilitzant **MindAR** i **A-Frame**. 
 
-## ¿Qué es MindAR?
-[MindAR](https://www.mindar.org/) es una biblioteca de código abierto para WebAR. Te permite crear aplicaciones de realidad aumentada que se ejecutan directamente en un navegador web (tanto en tu ordenador como en tu teléfono móvil), sin necesidad de que el usuario descargue o instale ninguna aplicación externa.
+## Què és MindAR?
+[MindAR](https://www.mindar.org/) és una biblioteca de codi obert per a WebAR. Et permet crear aplicacions de realitat augmentada que s'executen directament en un navegador web (tant al teu ordinador com al teu telèfon mòbil), sense necessitat que l'usuari descarregui o instal·li cap aplicació externa.
 
-### ¿Por qué WebAR en lugar de Unity u otros motores?
-Para crear proyectos de realidad aumentada tradicionales, se suelen utilizar motores potentes como Unity junto con herramientas como Vuforia o ARFoundation. Aunque son muy completos, tienen algunas barreras:
-- **Curva de aprendizaje:** Aprender la interfaz de Unity y programación en C# puede ser abrumador si no tienes experiencia previa en el desarrollo de videojuegos o 3D.
-- **Fricción para el usuario:** Para ver tu experiencia AR, las personas deben buscar y descargar una aplicación desde la App Store o Google Play.
+### Per què WebAR en lloc d'Unity o altres motors?
+Per a crear projectes de realitat augmentada tradicionals, se solen utilitzar motors potents com Unity juntament amb eines com Vuforia o ARFoundation. Tot i que són molt complets, tenen algunes barreres:
+- **Corba d'aprenentatge:** Aprendre la interfície d'Unity i la programació en C# pot ser aclaparador si no tens experiència prèvia en el desenvolupament de videojocs o 3D.
+- **Fricció per a l'usuari:** Per a veure la teva experiència AR, les persones han de buscar i descarregar una aplicació des de l'App Store o Google Play.
 
-Con **MindAR y tecnologías web**:
-- Es muy accesible. Si sabes un poco de HTML (o puedes seguir unas instrucciones paso a paso), puedes empezar inmediatamente. No hace falta saber de motores de videojuegos.
-- La experiencia se abre al instante: basta con enviar un enlace web o pedir a la gente que escanee un código QR.
+Amb **MindAR i tecnologies web**:
+- És molt accessible. Si saps una mica d'HTML (o pots seguir unes instruccions pas a pas), pots començar immediatament. No cal saber de motors de videojocs.
+- L'experiència s'obre a l'instant: n'hi ha prou amb enviar un enllaç web o demanar a la gent que escanegi un codi QR.
 
-## ¿Qué aprenderás en este tutorial?
-Este tutorial está diseñado específicamente para que puedas empezar de cero (sin saber usar Unity). Te guiaremos paso a paso a través de:
+## Què aprendràs en aquest tutorial?
+Aquest tutorial està dissenyat específicament perquè puguis començar de zero (sense saber fer servir Unity). Et guiarem pas a pas a través de:
 
-1. **Preparación del Entorno:** Cómo configurar tu ordenador con las herramientas gratuitas necesarias.
-2. **Rastreo de Imágenes:** Hacer que un modelo 3D aparezca al apuntar la cámara a un póster o tarjeta.
-3. **Rastreo Facial:** Colocar objetos virtuales como gafas, sombreros o máscaras sobre tu rostro usando tu webcam.
-4. **Interactividad:** Dar vida a la experiencia añadiendo animaciones básicas y eventos que respondan al hacer clic.
-5. **Publicación:** Subir tu proyecto a internet de forma gratuita para que cualquiera pueda probarlo en su móvil.
+1. **Preparació de l'Entorn:** Com configurar el teu ordinador amb les eines gratuïtes necessàries.
+2. **Rastreig d'Imatges:** Fer que un model 3D aparegui en apuntar la càmera cap a un pòster o targeta.
+3. **Rastreig Facial:** Col·locar objectes virtuals com ulleres, barrets o màscares sobre el teu rostre fent servir la teva webcam.
+4. **Interactivitat:** Donar vida a l'experiència afegint animacions bàsiques i esdeveniments que responguin en fer clic.
+5. **Publicació:** Pujar el teu projecte a internet de manera gratuïta perquè qualsevol pugui provar-lo al seu mòbil.
 
-¡Si estás listo, comencemos!
+Si estàs a punt, comencem!
 
-➡️ **[Siguiente: 1. Preparación del Entorno](1-Preparacion-del-Entorno)**
+➡️ **[Següent: 1. Preparació de l'Entorn](1-Preparacion-del-Entorno-ca)**

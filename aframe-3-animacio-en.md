@@ -1,10 +1,10 @@
-Paso anterior: [<<<Incorporar recursos](aframe-2-assets-en)
+Previous step: [<<<Assets](aframe-2-assets-en)
 
-<h1>Animar objetos:</h1>
+<h1>Animate objects:</h1>
 
-En este paso animaremos el cubo creado antes. Encontraréis el código entero en el repositorio: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/4_animation.html
+In this step, we will animate the cube created earlier. You can find the complete code in the repository: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/4_animation.html
 
-Incorporamos dentro del tag `<a-box>`, que ya hemos usado al paso anterior, el componente `animation` donde podemos concretar qué tipo transformación queremos efectuar (en este caso modificar la escala) y definir otros parámetros. En este caso estamos definiendo una animación que hace crecer el objeto desde la escala inicial (podemos ver en el tag `<a-box>` que es 2 en cada eje) hasta el valor 2.2 (`to="2.2 2.2 2.2"`), que una vez llega a su máximo se alterna con una animación de regreso al valor inicial (`direction="alternate"`), con una duración de 1000 milisegundos (`dur="1000"`) y que se repite infinitamente (``loop="true"``):
+We add the `animation` component inside the `<a-box>` tag, which we already used in the previous step, where we can specify what type of transformation we want to perform (in this case modifying the scale) and define other parameters. Here we are defining an animation that expands the object from its initial scale (we can see in the `<a-box>` tag that it is 2 on each axis) up to a value of 2.2 (`to="2.2 2.2 2.2"`). Once it reaches its maximum, it alternates with an animation returning to the initial value (`direction="alternate"`), with a duration of 1000 milliseconds (`dur="1000"`), repeating infinitely (`loop="true"`):
 
 ```html
       <a-box position="3 3 -10" rotation="0 45 45" scale="2 2 2" src="#boxTexture"
@@ -12,7 +12,7 @@ Incorporamos dentro del tag `<a-box>`, que ya hemos usado al paso anterior, el c
         </a-box>
 ```
 
-El código entero de la escena quedaría así:
+The complete scene code looks like this:
 
 ```html
     <a-scene environment="preset: yavapai">
@@ -27,4 +27,4 @@ El código entero de la escena quedaría así:
 ```
 
 
-**Próximo paso:** [Interaccionar con objetos>>>](aframe-4-interaccio-en)
+**Next step:** [Interact with objects>>>](aframe-4-interaccio-en)

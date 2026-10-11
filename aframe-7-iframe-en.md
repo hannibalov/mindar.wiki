@@ -1,29 +1,29 @@
-Paso anterior: [<<<Links](aframe-6-link-en)
+Previous step: [<<<Links](aframe-6-link-en)
 
-<h1>Uso de iframe:</h1>
+<h1>Using iframe:</h1>
 
-En este paso mostramos un ejemplo de cómo incorporar una escena externa A-Frame dentro de una página web html convencional mediante el uso del tag `<iframe>`. Podéis encontrar el código en el repositorio: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/8_iframe.html
+In this step, we show an example of how to embed an external A-Frame scene into a conventional HTML web page using the `<iframe>` tag. You can find the code in the repository: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/8_iframe.html
 
-Esta explicación mujer por hecho que quién la lee conoce CSS, HTML y Javascript.
+This explanation assumes the reader is familiar with CSS, HTML, and JavaScript.
 
-Incorporar una escena externa A-Frame mediante el tag `<iframe>` es trivial:
+Embedding an external A-Frame scene using the `<iframe>` tag is straightforward:
 
 `<iframe id="vr1" src="2_box.html"></iframe>`
 
-En el código siguiente hemos añadido unos cuántos estilos CSS y un poco de estructura HTML para dimensionar y centrar la escena, y también para disponer de un título y de un texto de pie de imagen.
+In the following code, we added some CSS styles and basic HTML structure to size and center the scene, as well as to include a heading and footer text.
 
-Adicionalmente, dado que la escena A-Frame muestra el icono de las gafas y no queremos que el modo pantalla entera o el de visión estereoscòpica se carguen dentro del iframe, hemos superpuesto un `<div>` así:
+Additionally, since the A-Frame scene shows the goggles icon and we do not want fullscreen mode or stereoscopic view to load inside the iframe, we superimposed a `<div>` like this:
 
 `<div id="go" onClick="javascript:document.location='2_box.html'"></div>`
 
-Hemos definido el estilo `#go` de forma que el `<div>` se convierte en un pequeño rectángulo semitransparent sobre el icono, así cuando clicamos en él cargamos directamente en la ventana del navegador el archivo html que contiene la escena.
+We styled `#go` so that the `<div>` becomes a small semi-transparent rectangle over the icon, so clicking it directly opens the HTML file containing the scene in the browser window.
 
 ```html
 <!DOCTYPE html>
 <html>
   <head>
     <title>A-Frame iframe</title>
-    <meta name="description" content="ejemplo iframe con a-frame">
+    <meta name="description" content="A-Frame iframe example">
 	<style>
 		#pagina{
 			width: 900px;
@@ -68,11 +68,11 @@ Hemos definido el estilo `#go` de forma que el `<div>` se convierte en un peque�
 			<div id="go" onClick="javascript:document.location='2_box.html'"></div>
 		</div>
 		<div id="footer">
-			<p>Clicar en las gafas para entrar</p>
+			<p>Click on the goggles to enter</p>
 		</div>		
 	</div>
   </body>
 </html>
 ```
-**Fin del tutorial** 
-[<<<Regresar al índice](https://gitlab.com/webXR/Tutorial_A-Frame_basic/wikis/home#es)
+**End of tutorial** 
+[<<<Back to index](aframe-Home-en)

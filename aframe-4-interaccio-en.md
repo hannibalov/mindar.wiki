@@ -1,12 +1,12 @@
-Paso anterior: [<<<Animar objectes](aframe-3-animacio-en)
+Previous step: [<<<Animation](aframe-3-animacio-en)
 
-<h1>Interactuar con objetos:</h1>
+<h1>Interact with objects:</h1>
 
-En este paso interactuaremos con el cubo creado en pasos previos. Encontraréis el código entero en el repositorio: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/5_cursor.html
+In this step, we will interact with the cube created in previous steps. You can find the complete code in the repository: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/5_cursor.html
 
-La interacción que practicaremos se basa en situar un puntero ante el punto de vista de forma que cuando exploremos la escena lo iremos superponiendo a los diferentes objetos. Si lo paramos sobre un objeto provocamos un evento de tipo mouseEnter de forma que si programamos el objeto para escucharlo podremos poner en marcha una acción, por ejemplo una animación.
+The interaction we will implement consists of placing a pointer in front of the camera viewpoint so that as we explore the scene, we hover over different objects. If we hover over an object, we trigger a mouseEnter event, allowing us to start an action, such as an animation, if the object is configured to listen for it.
 
-Empezamos añadiendo a la escena un tag `<a-camera>` dentro del cual haremos visible un puntero con el tag `<a-cursor>`. Tal y como se ve en el ejemplo, definimos con codificación hexadecimal el color del puntero para que contraste con los colores del entorno y se vea bien.
+We start by adding an `<a-camera>` tag to the scene, inside which we display a pointer using the `<a-cursor>` tag. As shown in the example, we define the cursor color in hexadecimal notation so that it contrasts well with the environment colors and remains clearly visible.
 
 ```html
       <a-camera>
@@ -14,7 +14,7 @@ Empezamos añadiendo a la escena un tag `<a-camera>` dentro del cual haremos vis
       </a-camera>
 ```
 
-A continuación, añadimos a nuestro cubo (recordad que ya tiene una animación de cambio de escala que se va repitiendo) una nueva animación con la propiedad `startEvents: mouseenter` de forma que se ponga en marcha cuando detecte nuestro cursor. Esta animación actúa sobre la propiedad rotation y hace girar el cubo:
+Next, we add a new animation to our cube (remember it already has a repeating scale animation) with the property `startEvents: mouseenter`, so that it triggers when it detects our cursor. This animation acts on the rotation property and spins the cube:
 
 ```html
       <a-box position="3 3 -10" rotation="0 45 45" scale="2 2 2" src="#boxTexture"
@@ -22,7 +22,7 @@ A continuación, añadimos a nuestro cubo (recordad que ya tiene una animación 
              animation__mouseenter="property: rotation; startEvents: mouseenter; dur: 300; to: 360 45 45">
       </a-box>
 ```
-El código entero de la escena quedaría así:
+The complete scene code looks like this:
 
 ```html
     <a-scene environment="preset: yavapai">
@@ -40,4 +40,4 @@ El código entero de la escena quedaría así:
     </a-scene>
 ```
 
-**Próximo paso:** [Importar objetos>>>](aframe-5-entitats-en)
+**Next step:** [Import objects>>>](aframe-5-entitats-en)

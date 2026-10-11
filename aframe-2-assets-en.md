@@ -1,11 +1,11 @@
-Paso anterior: [<<<Escena](aframe-1-escena-en)
+Previous step: [<<<Scene](aframe-1-escena-en)
 
-<h1>Incorporar recursos (assets):</h1>
+<h1>Incorporating resources (assets):</h1>
 
-En este segundo paso crearemos un recurso de textura y una forma primitiva donde aplicarlo. Encontraréis el código entero en el repositorio: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/3_assets.html
-También encontraréis el archivo de imagen usado, un PNG de 1024x1024 píxeles.
+In this second step, we will create a texture asset and a primitive shape to apply it to. You can find the complete code in the repository: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/3_assets.html
+You will also find the image file used, a 1024x1024 pixel PNG.
 
-Para incorporar nuevos recursos a la escena, por ejemplo imágenes para texturar objetos, usamos el tag `<a-assets>` dentro del tal tag `<a-scene>` de la forma siguiente:
+To incorporate new assets into the scene, such as images to texture objects, we use the `<a-assets>` tag inside the `<a-scene>` tag as follows:
 
 ```html
     <a-scene>
@@ -15,15 +15,15 @@ Para incorporar nuevos recursos a la escena, por ejemplo imágenes para texturar
     </a-scene>
 ```
 
-En este caso el tag `<a-assets>` incluye un recurso de imagen. Hemos usado el tag `<img>` con la propiedad `id` (para proporcionarle un nombre que después podremos usar para llamarlo, tal y cómo haríamos con un estilo CSS, por ejemplo) y la propiedad `src` donde referenciamos la url del archivo de imagen que queremos usar.
+In this case, the `<a-assets>` tag includes an image resource. We have used the `<img>` tag with the `id` property (to provide a name that we can later use to reference it, just like we would with a CSS style, for example) and the `src` property referencing the URL of the image file we want to use.
 
-A continuación podemos añadir a la escena un objeto, por ejemplo una primitiva en forma de cubo, y llamar el recurso de imagen desde el objeto con la propiedad `src`. Igual que en el caso del objeto de texto que hemos usado al paso 1, también podemos usar propiedades como posición, rotación o escala:
+Next, we can add an object to the scene, for instance a cube primitive, and reference the image asset from the object using the `src` property. Just like with the text object in step 1, we can also use properties like position, rotation, or scale:
 
 ```html
       <a-box position="3 3 -10" rotation="0 45 45" scale="2 2 2" src="#boxTexture"></a-box>
 ```
 
-El código de la escena quedaría así (en este ejemplo el entorno 'arches' del paso 1 ha sido actualizado a 'yapavai', un desierto):
+The scene code looks like this (in this example the 'arches' environment from step 1 has been updated to 'yavapai', a desert):
 
 ```html
     <a-scene environment="preset: yavapai">
@@ -36,4 +36,4 @@ El código de la escena quedaría así (en este ejemplo el entorno 'arches' del 
 ```
 
 
-**Próximo paso:** [Animar objectos>>>](aframe-3-animacio-en)
+**Next step:** [Animate objects>>>](aframe-3-animacio-en)

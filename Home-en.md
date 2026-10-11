@@ -1,28 +1,28 @@
-# Bienvenido al Tutorial de MindAR
+# Welcome to the MindAR Tutorial
 
-¡Bienvenido! En este tutorial aprenderás a crear experiencias de Realidad Aumentada (AR) para la web utilizando **MindAR** y **A-Frame**. 
+Welcome! In this tutorial you will learn how to create Augmented Reality (AR) experiences for the web using **MindAR** and **A-Frame**. 
 
-## ¿Qué es MindAR?
-[MindAR](https://www.mindar.org/) es una biblioteca de código abierto para WebAR. Te permite crear aplicaciones de realidad aumentada que se ejecutan directamente en un navegador web (tanto en tu ordenador como en tu teléfono móvil), sin necesidad de que el usuario descargue o instale ninguna aplicación externa.
+## What is MindAR?
+[MindAR](https://www.mindar.org/) is an open-source library for WebAR. It allows you to create augmented reality applications that run directly in a web browser (both on your computer and on your mobile phone), without requiring the user to download or install any external application.
 
-### ¿Por qué WebAR en lugar de Unity u otros motores?
-Para crear proyectos de realidad aumentada tradicionales, se suelen utilizar motores potentes como Unity junto con herramientas como Vuforia o ARFoundation. Aunque son muy completos, tienen algunas barreras:
-- **Curva de aprendizaje:** Aprender la interfaz de Unity y programación en C# puede ser abrumador si no tienes experiencia previa en el desarrollo de videojuegos o 3D.
-- **Fricción para el usuario:** Para ver tu experiencia AR, las personas deben buscar y descargar una aplicación desde la App Store o Google Play.
+### Why WebAR instead of Unity or other engines?
+To create traditional augmented reality projects, powerful engines like Unity are often used alongside tools like Vuforia or ARFoundation. Although they are very comprehensive, they have some barriers:
+- **Learning curve:** Learning the Unity interface and programming in C# can be overwhelming if you don't have prior experience in video game or 3D development.
+- **User friction:** To view your AR experience, people must find and download an app from the App Store or Google Play.
 
-Con **MindAR y tecnologías web**:
-- Es muy accesible. Si sabes un poco de HTML (o puedes seguir unas instrucciones paso a paso), puedes empezar inmediatamente. No hace falta saber de motores de videojuegos.
-- La experiencia se abre al instante: basta con enviar un enlace web o pedir a la gente que escanee un código QR.
+With **MindAR and web technologies**:
+- It is very accessible. If you know a bit of HTML (or can follow step-by-step instructions), you can start immediately. No need to know about game engines.
+- The experience opens instantly: simply send a web link or ask people to scan a QR code.
 
-## ¿Qué aprenderás en este tutorial?
-Este tutorial está diseñado específicamente para que puedas empezar de cero (sin saber usar Unity). Te guiaremos paso a paso a través de:
+## What will you learn in this tutorial?
+This tutorial is specifically designed so that you can start from scratch (without knowing how to use Unity). We will guide you step by step through:
 
-1. **Preparación del Entorno:** Cómo configurar tu ordenador con las herramientas gratuitas necesarias.
-2. **Rastreo de Imágenes:** Hacer que un modelo 3D aparezca al apuntar la cámara a un póster o tarjeta.
-3. **Rastreo Facial:** Colocar objetos virtuales como gafas, sombreros o máscaras sobre tu rostro usando tu webcam.
-4. **Interactividad:** Dar vida a la experiencia añadiendo animaciones básicas y eventos que respondan al hacer clic.
-5. **Publicación:** Subir tu proyecto a internet de forma gratuita para que cualquiera pueda probarlo en su móvil.
+1. **Environment Setup:** How to configure your computer with the necessary free tools.
+2. **Image Tracking:** Making a 3D model appear when pointing the camera at a poster or card.
+3. **Face Tracking:** Placing virtual objects like glasses, hats, or masks on your face using your webcam.
+4. **Interactivity:** Bringing the experience to life by adding basic animations and events that respond on click.
+5. **Publishing:** Uploading your project to the internet for free so that anyone can test it on their mobile phone.
 
-¡Si estás listo, comencemos!
+If you are ready, let's get started!
 
-➡️ **[Siguiente: 1. Preparación del Entorno](1-Preparacion-del-Entorno)**
+➡️ **[Next: 1. Environment Setup](1-Preparacion-del-Entorno-en)**

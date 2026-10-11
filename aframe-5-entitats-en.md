@@ -1,16 +1,16 @@
-Paso anterior: [<<<Interaccionar con objetos](aframe-4-interaccio-en)
+Previous step: [<<<Interaction](aframe-4-interaccio-en)
 
-<h1>Importar objectos:</h1>
+<h1>Import objects:</h1>
 
-En este paso incorporaremos una geometría desde un archivo externo. Encontraréis el código entero en el repositorio: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/monkey03.html
+In this step, we will incorporate geometry from an external file. You can find the complete code in the repository: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/monkey03.html
 
-Seguramente desearemos incorporar a la escena objetos más complejos que los que permiten las primitivas, posiblemente que hemos modelado o que proceden de algún repositorio.
+We will likely want to add more complex objects to the scene than basic primitives allow—possibly models we created ourselves or obtained from a repository.
 
-Podemos modelar con cualquier programa de 3D siempre y cuando exportamos en un formato compatible con A-Frame. En este ejemplo hemos usado una geometría generada con el programa Blender. En el repositorio encontraréis el archivo en formato de edición .blend, pero también la versión exportada a formato .obj y el archivo adjunto de datos con extensión .mtl, que son los dos archivos que usará A-Frame, además del archivo de imagen para las texturas.
+We can model using any 3D software as long as we export to a format compatible with A-Frame. In this example, we used geometry created in Blender. In the repository, you will find the file in .blend editing format, as well as the exported .obj format and the accompanying material data file with the .mtl extension. These two files, along with the texture image file, are what A-Frame will use.
 
-El archivo .obj contiene la descripción de la geometría, mientras que el archivo .mtl contiene una definición de los materiales, incluida la referencia al archivo de imagen para las texturas que hemos usado, en nuestro caso un jpg.
+The .obj file contains the geometry description, while the .mtl file contains material definitions, including the reference to the image file used for textures—in our case, a JPG.
 
-El código del archivo .mtl tiene este aspecto:
+The code in the .mtl file looks like this:
 
 ```
 # Blender MTL File: 'monkey03.blend'
@@ -28,14 +28,14 @@ illum 1
 map_Kd granit.jpg
 ```
 
-Empezamos añadiendo dentro de la parte de assets dos nuevos recursos, cada uno dentro de un tag `<a-asset-item>`. Uno para la geometría (obj) y el otro para el material (mtl):
+We begin by adding two new resources inside the assets section, each inside an `<a-asset-item>` tag: one for the geometry (OBJ) and another for the material (MTL):
 
 ```html
         <a-asset-item id="objecte" src="monkey03.obj"></a-asset-item>
         <a-asset-item id="objecte-mtl" src="monkey03.mtl"></a-asset-item>
 ```
 
-Después, en la raíz de la escena incorporamos un tag `<a-entity>` que incluye las llamadas a los assets y una animación (nos ayudará a ver mejor la geometría y la textura):
+Next, in the root of the scene, we add an `<a-entity>` tag referencing the assets and an animation (which helps us better visualize the geometry and texture):
 
 ```html
       <a-entity obj-model="obj: #objecte; mtl: #objecte-mtl"
@@ -46,7 +46,7 @@ Después, en la raíz de la escena incorporamos un tag `<a-entity>` que incluye 
       </a-entity>
 ```
 
-El código de la escena quedaría así:
+The scene code looks like this:
 
 ```html
    <a-scene environment="preset: forest">
@@ -72,5 +72,5 @@ El código de la escena quedaría así:
     </a-scene>
 ```
 
-**Próximo paso:**
+**Next step:**
 [Links>>>](aframe-6-link-en)

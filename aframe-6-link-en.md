@@ -1,16 +1,14 @@
-Paso anterior: [<<<Importar objetos](aframe-5-entitats-en)
+Previous step: [<<<Import objects](aframe-5-entitats-en)
 
 <h1>Links:</h1>
 
-En este paso incorporaremos un link a una escena contenida en otro archivo .html. Encontraréis el código entero en el repositorio: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/7_link.html
+In this step, we will add a link to a scene contained in another .html file. You can find the complete code in the repository: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/7_link.html
 
-Para posibilitar la navegación entre escenas, A-Frame proporciona el tag `<a-link>`, que actúa como un portal a través del cual podemos saltar a otro fichero html.
+To enable navigation between scenes, A-Frame provides the `<a-link>` tag, which acts as a portal through which we can jump to another HTML file.
 
-``
+This tag allows you to define the target HTML file's URL, the image to display, and its position, among other properties. To use an image, add a new `<img>` tag to the `<a-assets>` section.
 
-Este tag permite definir la url del fichero html de destino, la imagen que queremos usar y su posición, entre otros. Para usar una imagen hay que incorporar a la parte de `<a-assets>` un nuevo tag `<img>`.
-
-El código de la escena quedaría así:
+The scene code looks like this:
 
 ```html
    <a-scene environment="preset: yavapai">
@@ -29,4 +27,4 @@ El código de la escena quedaría así:
     </a-scene>
 ```
 
-**Siguiente paso:** [Uso de iframe>>>](aframe-7-iframe-en)
+**Next step:** [Using iframe>>>](aframe-7-iframe-en)

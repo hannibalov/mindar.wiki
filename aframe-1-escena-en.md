@@ -1,10 +1,10 @@
-**[<<<Retorno al índice](https://gitlab.com/webXR/Tutorial_A-Frame_basic/wikis/home#es)**
+**[<<<Back to index](aframe-Home-en)**
 
-<h1>Escena:</h1>
+<h1>Scene:</h1>
 
-En este primer paso nos limitaremos a crear una escena, dotarla de un entorno predefinido y añadirle un texto. Encontraréis el código entero en el repositorio: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/1_environment.html
+In this first step, we will create a scene, configure a predefined environment, and add some text. You can find the complete code in the repository: https://gitlab.com/webxr/tutorial_a-frame_basic/blob/master/1_environment.html
 
-Partimos de una estructura típica de documento HTML dividida en HEAD y BODY que podemos editar con cualquier editor de texto plano y que guardaremos como un documento nuevo con extensión .html:
+We start from a typical HTML document structure divided into HEAD and BODY that we can edit with any plain text editor and save as a new file with the .html extension:
 
 ```html
   <HTML>
@@ -13,7 +13,7 @@ Partimos de una estructura típica de documento HTML dividida en HEAD y BODY que
   </HTML>
 ```
 
-En la parte del HEAD debemos incluir una llamada a la librería A-FRAME:
+In the HEAD section, we must include a call to the A-FRAME library:
 
 ```html
    <HEAD>
@@ -21,7 +21,7 @@ En la parte del HEAD debemos incluir una llamada a la librería A-FRAME:
    </HEAD>
 ```
 
-Y, para disponer de un en torno 3D de forma inmediata y poder poner a prueba la visualización, también podemos añadir a la parte del HEAD una línea que cargue la librería de entornos predefinidos:
+And, to immediately have a 3D environment and test the visualization, we can also add a line to the HEAD section that loads the predefined environments library:
 
 ```html
    <HEAD>
@@ -30,7 +30,7 @@ Y, para disponer de un en torno 3D de forma inmediata y poder poner a prueba la 
    </HEAD>
 ```
 
-En la parte del BODY podemos añadir una escena así:
+In the BODY section, we can add a scene like this:
 
 ```html
    <BODY>
@@ -38,9 +38,9 @@ En la parte del BODY podemos añadir una escena así:
    </BODY>
 ```
 
-Donde `environment="preset: arches"` incorpora a la escena un entorno predefinido llamado `arches`. Podemos probar con otros entornos: default, contact, egypt, checkerboard, forest, goaland, yavapai, goldmine, threetowers, poison, arches, tron, japan, dream, volcano, starry y osiris. Para saber más sobre 'environment' consultar: https://github.com/feiss/aframe-environment-component#parameters
+Where `environment="preset: arches"` embeds a predefined environment named `arches` into the scene. We can experiment with other environments: default, contact, egypt, checkerboard, forest, goaland, yavapai, goldmine, threetowers, poison, arches, tron, japan, dream, volcano, starry, and osiris. To learn more about 'environment', see: https://github.com/feiss/aframe-environment-component#parameters
 
-Finalmente, para incorporar un elemento básico en la escena, como por ejemplo un texto con la expresión 'Welcome!', podemos añadir dentro del tag `<a-scene>` una línea más con el tag `<a-text>`como se ve aquí:
+Finally, to add a basic element to the scene, such as text displaying 'Welcome!', we can add another line inside the `<a-scene>` tag using the `<a-text>` tag, as shown here:
 
 ```html
    <BODY>
@@ -50,15 +50,15 @@ Finalmente, para incorporar un elemento básico en la escena, como por ejemplo u
    </BODY>
 ```
 
-Donde `value` permite incorporar el texto que deseamos y donde se puede ver como usamos los parámetros de color (definiendo el color rojo en codificación hexadecimal), la posición y la escala. Cambiando los valores de los parámetros podremos aprender como afectan a la visualización.
+Where `value` lets us specify the desired text, and where we can see how we use the color parameters (defining red in hexadecimal notation), position, and scale. By changing parameter values, we can learn how they affect the visualization.
 
 
-**Modos de visualización: desktop, móvil e inspector:**
+**Viewing modes: desktop, mobile, and inspector:**
 
-Para comprobar el resultado solo hay que guardar el documento y cargarlo en el navegador web.
-Cuando visualizamos A-Frame aparece el icono de unas gafas en la parte inferior derecha. Si estamos trabajando en un ordenador, este icono nos proporciona visión a pantalla completa, de la que podemos salir pulsando la tecla `ESC`. Si estamos trabajando con un dispositivo móvil, este icono proporciona el modo de pantalla partida para visión estereoscòpica destinada a un HMD.
-Los navegadores como Firefox o Chrome también proporcionan un modo Inspector similar al que permite examinar el código de las páginas HTML, destinado a examinar las escenas 3D. Se activa pulsando las teclas `Ctrl Alt i`
+To check the result, simply save the file and load it in a web browser.
+When viewing A-Frame, a goggles icon appears in the bottom right corner. If working on a computer, this icon toggles fullscreen view, which can be exited by pressing the `ESC` key. If working on a mobile device, this icon toggles split-screen mode for stereoscopic viewing designed for an HMD.
+Browsers like Firefox or Chrome also provide an Inspector mode similar to inspecting HTML web page code, designed for examining 3D scenes. It is activated by pressing `Ctrl Alt i`.
 
 
-**Próximo paso:**
-[Recursos>>>](aframe-2-assets-en)
+**Next step:**
+[Assets>>>](aframe-2-assets-en)
