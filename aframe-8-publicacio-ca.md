@@ -14,15 +14,37 @@ Afortunadament, avui dia existeixen serveis gratuïts d'allotjament web estàtic
 
 Una de les maneres més directes, còmodes i estàndard d'allotjar el teu projecte web és utilitzant **GitHub Pages**.
 
-### Instruccions per publicar:
-1. Assegura't de tenir un compte a [GitHub](https://github.com/) i crea un repositori per al teu projecte.
-2. Puja tots els fitxers del teu projecte (`index.html`, imatges, models 3D i recursos en carpetes com `assets/`) a la branca principal del teu repositori.
-3. A la interfície web del teu repositori a GitHub, entra a la pestanya **Settings** (Configuració) a la barra superior.
-4. Al menú de navegació lateral esquerre, fes clic a **Pages**.
-5. A la secció **Build and deployment > Branch**, selecciona la teva branca principal (habitualment **main** o **master**).
-6. Deixa la carpeta com `/root` i prem **Save** (Desar).
+### Instruccions pas a pas per publicar:
 
-Espera un parell de minuts. En refrescar la pàgina, GitHub Pages et mostrarà un missatge indicant que el teu lloc web està publicat, juntament amb un enllaç públic amb format: `https://[el-teu-usuari].github.io/[nom-del-repositori]/`
+#### 1. Crear el repositori a GitHub
+1. Inicia sessió a [GitHub](https://github.com/) i fes clic a **New** per crear un nou repositori.
+2. Posa-li un nom (per exemple, `el-meu-projecte-ar`).
+3. **Molt important:** Assegura't de marcar el repositori com a **Public** (Públic). En els comptes gratuïts de GitHub, GitHub Pages només funciona en repositoris públics.
+4. Fes clic a **Create repository**.
+
+#### 2. Preparar els fitxers del projecte
+Abans de pujar el teu projecte, assegura't de complir aquestes tres regles d'or:
+* **Fitxer principal:** La teva escena principal s'ha d'anomenar obligatòriament `index.html` i estar a l'arrel de la carpeta (no dins de subcarpetes). Si té un altre nom, el navegador mostrarà un error 404 en entrar-hi.
+* **Rutes relatives:** Al teu codi HTML, totes les crides a imatges i models han d'utilitzar rutes relatives (per exemple: `src="./assets/model.glb"` o `src="oxid.png"`). Mai utilitzis rutes absolutes que comencin per barra (com `/assets/...`) ni rutes locals del teu disc dur (`C:/...` o `file:///...`).
+* **Majúscules i minúscules:** Els servidors de GitHub distingeixen estrictament entre majúscules i minúscules. Si la teva carpeta es diu `assets/`, al teu HTML ha de figurar en minúscules.
+
+#### 3. Pujar els fitxers a GitHub
+El mètode més senzill sense utilitzar comandes de terminal:
+1. A la pàgina del teu repositori acabat de crear a GitHub, fes clic a l'enllaç **"uploading an existing file"** (o al botó superior **Add file > Upload files**).
+2. Arrossega i deixa anar des del teu ordinador el fitxer `index.html` i la carpeta `assets/` amb tots els teus models i textures.
+3. A la part inferior, fes clic al botó verd **Commit changes**.
+
+#### 4. Activar GitHub Pages
+1. Entra a la pestanya **Settings** (Configuració) a la barra superior del teu repositori.
+2. Al menú de navegació lateral esquerre, fes clic a **Pages**.
+3. A la secció **Build and deployment**:
+   - A **Source**, assegura't que estigui seleccionat **Deploy from a branch**.
+   - A **Branch**, selecciona la teva branca principal (**main** o **master**).
+   - A la carpeta, deixa seleccionat **/ (root)**.
+   - Fes clic al botó **Save** (Desar).
+
+Espera entre 1 i 2 minuts. En refrescar la pàgina, GitHub Pages et mostrarà un missatge indicant que el teu lloc web està publicat (*"Your site is live at..."*), juntament amb un enllaç públic amb format:  
+`https://[el-teu-usuari].github.io/[nom-del-repositori]/`
 
 ## Comparteix amb facilitat (Generar un codi QR)
 

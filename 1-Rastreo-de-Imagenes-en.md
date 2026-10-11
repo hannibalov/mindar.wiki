@@ -4,7 +4,7 @@ Since you already know A-Frame, the web code part for image tracking will be ver
 
 If the physical image is not good, the 3D model will jitter, disappear quickly, or won't even show up.
 
-## 2.1 What makes a good image for AR?
+## 1.1 What makes a good image for AR?
 
 MindAR, like other computer vision engines, does not "see" the image like humans do. Instead, it converts it to grayscale and extracts **Feature Points**. A feature point is typically a sharp change in contrast, such as a corner or a sharp edge.
 
@@ -30,7 +30,7 @@ Your feature points must be spread throughout the image. If you have a white can
 
 ---
 
-## 2.2 Compiling the Image (Target Compiler)
+## 1.2 Compiling the Image (Target Compiler)
 
 Once your image is chosen:
 1. Go to the official tool: [MindAR Target Compiler](https://hiukim.github.io/mind-ar-js-doc/tools/compile)
@@ -41,7 +41,7 @@ Save this file in your `assets/` folder (for example, `assets/targets.mind`).
 
 ---
 
-## 2.3 Condensed A-Frame Code
+## 1.3 Condensed A-Frame Code
 
 Since you already know A-Frame, integrating MindAR only requires loading its scripts and using the `mindar-image` component in `<a-scene>`. Here is the essential structure:
 
@@ -49,12 +49,12 @@ Since you already know A-Frame, integrating MindAR only requires loading its scr
 <html>
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
   </head>
   <body>
     <!-- 1. Initialize MindAR pointing to our compiled file -->
-    <a-scene mindar-image="imageTargetSrc: ./assets/targets.mind;" color-space="sRGB" renderer="colorManagement: true, physicallyCorrectLights" vr-mode-ui="enabled: false" device-orientation-permission-ui="enabled: false">
+    <a-scene mindar-image="imageTargetSrc: ./assets/targets.mind;" color-space="sRGB" renderer="colorManagement: true;" vr-mode-ui="enabled: false" device-orientation-permission-ui="enabled: false">
       
       <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
       

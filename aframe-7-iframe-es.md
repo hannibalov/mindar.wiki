@@ -12,11 +12,11 @@ Incorporar una escena externa A-Frame mediante el tag `<iframe>` es trivial:
 
 En el código siguiente hemos añadido unos cuántos estilos CSS y un poco de estructura HTML para dimensionar y centrar la escena, y también para disponer de un título y de un texto de pie de imagen.
 
-Adicionalmente, dado que la escena A-Frame muestra el icono de las gafas y no queremos que el modo pantalla entera o el de visión estereoscòpica se carguen dentro del iframe, hemos superpuesto un `<div>` así:
+Adicionalmente, dado que la escena A-Frame muestra el icono de las gafas y no queremos que el modo pantalla entera o el de visión estereoscópica se carguen dentro del iframe, hemos superpuesto un `<div>` así:
 
-`<div id="go" onClick="javascript:document.location='2_box.html'"></div>`
+`<div id="go" onclick="window.location.href='2_box.html'"></div>`
 
-Hemos definido el estilo `#go` de forma que el `<div>` se convierte en un pequeño rectángulo semitransparent sobre el icono, así cuando clicamos en él cargamos directamente en la ventana del navegador el archivo html que contiene la escena.
+Hemos definido el estilo `#go` de forma que el `<div>` se convierte en un pequeño rectángulo semitransparente sobre el icono, así cuando clicamos en él cargamos directamente en la ventana del navegador el archivo html que contiene la escena.
 
 ```html
 <!DOCTYPE html>
@@ -65,7 +65,7 @@ Hemos definido el estilo `#go` de forma que el `<div>` se convierte en un peque�
 		</div>
 		<div id="VRarea">
 			<iframe id="vr1" src="2_box.html"></iframe>
-			<div id="go" onClick="javascript:document.location='2_box.html'"></div>
+			<div id="go" onclick="window.location.href='2_box.html'"></div>
 		</div>
 		<div id="footer">
 			<p>Clicar en las gafas para entrar</p>

@@ -4,7 +4,7 @@ Dado que ya conoces A-Frame, la parte del código web para el rastreo de imágen
 
 Si la imagen física no es buena, el modelo 3D temblará, desaparecerá rápidamente o ni siquiera llegará a mostrarse.
 
-## 2.1 ¿Qué hace que una imagen sea buena para AR?
+## 1.1 ¿Qué hace que una imagen sea buena para AR?
 
 MindAR, al igual que otros motores de visión por computador, no "ve" la imagen como los humanos. En su lugar, la pasa a escala de grises y extrae **Puntos de Característica (Feature Points)**. Un punto de característica es típicamente un cambio brusco de contraste, como una esquina o un borde afilado.
 
@@ -30,7 +30,7 @@ Tus puntos de característica deben estar repartidos por toda la imagen. Si tien
 
 ---
 
-## 2.2 Compilar la Imagen (Target Compiler)
+## 1.2 Compilar la Imagen (Target Compiler)
 
 Una vez elegida tu imagen:
 1. Ve a la herramienta oficial: [MindAR Target Compiler](https://hiukim.github.io/mind-ar-js-doc/tools/compile)
@@ -41,7 +41,7 @@ Guarda este archivo en tu carpeta `assets/` (por ejemplo, `assets/targets.mind`)
 
 ---
 
-## 2.3 Código A-Frame condensado
+## 1.3 Código A-Frame condensado
 
 Como ya conoces A-Frame, integrar MindAR solo requiere cargar sus scripts y usar el componente `mindar-image` en `<a-scene>`. Aquí tienes la estructura esencial:
 
@@ -54,7 +54,7 @@ Como ya conoces A-Frame, integrar MindAR solo requiere cargar sus scripts y usar
   </head>
   <body>
     <!-- 1. Inicializar MindAR apuntando a nuestro archivo compilado -->
-    <a-scene mindar-image="imageTargetSrc: ./assets/targets.mind;" color-space="sRGB" renderer="colorManagement: true, physicallyCorrectLights" vr-mode-ui="enabled: false" device-orientation-permission-ui="enabled: false">
+    <a-scene mindar-image="imageTargetSrc: ./assets/targets.mind;" color-space="sRGB" renderer="colorManagement: true;" vr-mode-ui="enabled: false" device-orientation-permission-ui="enabled: false">
       
       <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
       

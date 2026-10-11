@@ -1,4 +1,4 @@
-Paso anterior: [<<<Animar objectes](aframe-3-animacio-es)
+Paso anterior: [<<<Animar objetos](aframe-3-animacio-es)
 
 <h1>Interactuar con objetos:</h1>
 

@@ -14,15 +14,37 @@ Afortunadamente, hoy en día existen servicios gratuitos de alojamiento web est�
 
 Una de las formas más directas, cómodas y estándar de alojar tu proyecto web es utilizando **GitHub Pages**.
 
-### Instrucciones para publicar:
-1. Asegúrate de tener una cuenta en [GitHub](https://github.com/) y crea un repositorio para tu proyecto.
-2. Sube todos los archivos de tu proyecto (`index.html`, imágenes, modelos 3D y recursos en carpetas como `assets/`) a la rama principal de tu repositorio.
-3. En la interfaz web de tu repositorio en GitHub, entra en la pestaña **Settings** (Configuración) en la barra superior.
-4. En el menú de navegación lateral izquierdo, haz clic en **Pages**.
-5. En la sección **Build and deployment > Branch**, selecciona tu rama principal (habitualmente **main** o **master**).
-6. Deja la carpeta como `/root` y pulsa **Save** (Guardar).
+### Instrucciones paso a paso para publicar:
 
-Espera un par de minutos. Al refrescar la página, GitHub Pages te mostrará un mensaje indicando que tu sitio web está publicado, junto con un enlace público con formato: `https://[tu-usuario].github.io/[nombre-del-repositorio]/`
+#### 1. Crear el repositorio en GitHub
+1. Inicia sesión en [GitHub](https://github.com/) y haz clic en **New** para crear un nuevo repositorio.
+2. Asígnale un nombre (por ejemplo, `mi-proyecto-ar`).
+3. **Muy importante:** Asegúrate de marcar el repositorio como **Public** (Público). En las cuentas gratuitas de GitHub, GitHub Pages solo funciona en repositorios públicos.
+4. Haz clic en **Create repository**.
+
+#### 2. Preparar los archivos del proyecto
+Antes de subir tu proyecto, asegúrate de cumplir estas tres reglas de oro:
+* **Archivo principal:** Tu escena principal debe llamarse obligatoriamente `index.html` y estar en la raíz de la carpeta (no dentro de subcarpetas). Si tiene otro nombre, el navegador mostrará un error 404 al entrar.
+* **Rutas relativas:** En tu código HTML, todas las llamadas a imágenes y modelos deben usar rutas relativas (por ejemplo: `src="./assets/modelo.glb"` o `src="oxid.png"`). Nunca uses rutas absolutas que comiencen por barra (como `/assets/...`) ni rutas locales de tu disco duro (`C:/...` o `file:///...`).
+* **Mayúsculas y minúsculas:** Los servidores de GitHub distinguen estrictamente entre mayúsculas y minúsculas. Si tu carpeta se llama `assets/`, en tu HTML debe figurar en minúsculas.
+
+#### 3. Subir los archivos a GitHub
+El método más sencillo sin usar comandos de terminal:
+1. En la página de tu repositorio recién creado en GitHub, haz clic en el enlace **"uploading an existing file"** (o en el botón superior **Add file > Upload files**).
+2. Arrastra y suelta desde tu ordenador el archivo `index.html` y la carpeta `assets/` con todos tus modelos y texturas.
+3. En la parte inferior, haz clic en el botón verde **Commit changes**.
+
+#### 4. Activar GitHub Pages
+1. Entra en la pestaña **Settings** (Configuración) en la barra superior de tu repositorio.
+2. En el menú de navegación lateral izquierdo, haz clic en **Pages**.
+3. En la sección **Build and deployment**:
+   - En **Source**, asegúrate de que esté seleccionado **Deploy from a branch**.
+   - En **Branch**, selecciona tu rama principal (**main** o **master**).
+   - En la carpeta, deja seleccionado **/ (root)**.
+   - Haz clic en el botón **Save** (Guardar).
+
+Espera entre 1 y 2 minutos. Al refrescar la página, GitHub Pages te mostrará un mensaje indicando que tu sitio web está publicado (*"Your site is live at..."*), junto con un enlace público con formato:  
+`https://[tu-usuario].github.io/[nombre-del-repositorio]/`
 
 ## Comparte con facilidad (Generar un código QR)
 

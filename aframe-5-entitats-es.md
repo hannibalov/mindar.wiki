@@ -1,12 +1,12 @@
 Paso anterior: [<<<Interaccionar con objetos](aframe-4-interaccio-es)
 
-<h1>Importar objectos:</h1>
+<h1>Importar objetos:</h1>
 
 En este paso incorporaremos una geometría desde un archivo externo. Encontraréis el código entero en el repositorio: https://github.com/hannibalov/mindar/blob/main/aframe/monkey03.html
 
 Seguramente desearemos incorporar a la escena objetos más complejos que los que permiten las primitivas, posiblemente que hemos modelado o que proceden de algún repositorio.
 
-Podemos modelar con cualquier programa de 3D siempre y cuando exportamos en un formato compatible con A-Frame. En este ejemplo hemos usado una geometría generada con el programa Blender. En el repositorio encontraréis el archivo en formato de edición .blend ([monkey03.blend](https://github.com/hannibalov/mindar/blob/main/assets/monkey03.blend)), pero también la versión exportada a formato .obj ([monkey03.obj](https://github.com/hannibalov/mindar/blob/main/assets/monkey03.obj)) y el archivo adjunto de datos con extensión .mtl ([monkey03.mtl](https://github.com/hannibalov/mindar/blob/main/assets/monkey03.mtl)), que son los dos archivos que usará A-Frame, además del archivo de imagen para las texturas ([granit.jpg](https://github.com/hannibalov/mindar/blob/main/assets/granit.jpg)).
+Podemos modelar con cualquier programa de 3D siempre y cuando exportemos en un formato compatible con A-Frame. En este ejemplo hemos usado una geometría generada con el programa Blender. En el repositorio encontraréis el archivo en formato de edición .blend ([monkey03.blend](https://github.com/hannibalov/mindar/blob/main/assets/monkey03.blend)), pero también la versión exportada a formato .obj ([monkey03.obj](https://github.com/hannibalov/mindar/blob/main/assets/monkey03.obj)) y el archivo adjunto de datos con extensión .mtl ([monkey03.mtl](https://github.com/hannibalov/mindar/blob/main/assets/monkey03.mtl)), que son los dos archivos que usará A-Frame, además del archivo de imagen para las texturas ([granit.jpg](https://github.com/hannibalov/mindar/blob/main/assets/granit.jpg)).
 
 El archivo .obj contiene la descripción de la geometría, mientras que el archivo .mtl contiene una definición de los materiales, incluida la referencia al archivo de imagen para las texturas que hemos usado, en nuestro caso un jpg.
 

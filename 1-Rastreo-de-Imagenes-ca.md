@@ -4,7 +4,7 @@ Atès que ja coneixes A-Frame, la part del codi web per al rastreig d'imatges et
 
 Si la imatge física no és bona, el model 3D tremolarà, desapareixerà ràpidament o ni tan sols arribarà a mostrar-se.
 
-## 2.1 Què fa que una imatge sigui bona per a AR?
+## 1.1 Què fa que una imatge sigui bona per a AR?
 
 MindAR, igual que altres motors de visió per computador, no "veu" la imatge com els humans. En el seu lloc, la passa a escala de grisos i extreu **Punts de Característica (Feature Points)**. Un punt de característica és típicament un canvi brusc de contrast, com una cantonada o una vora afilada.
 
@@ -30,7 +30,7 @@ Els teus punts de característica han d'estar repartits per tota la imatge. Si t
 
 ---
 
-## 2.2 Compilar la Imatge (Target Compiler)
+## 1.2 Compilar la Imatge (Target Compiler)
 
 Un cop triada la teva imatge:
 1. Vés a l'eina oficial: [MindAR Target Compiler](https://hiukim.github.io/mind-ar-js-doc/tools/compile)
@@ -41,7 +41,7 @@ Guarda aquest arxiu a la teva carpeta `assets/` (per exemple, `assets/targets.mi
 
 ---
 
-## 2.3 Codi A-Frame condensat
+## 1.3 Codi A-Frame condensat
 
 Com que ja coneixes A-Frame, integrar MindAR només requereix carregar els seus scripts i usar el component `mindar-image` a `<a-scene>`. Aquí tens l'estructura essencial:
 
@@ -49,12 +49,12 @@ Com que ja coneixes A-Frame, integrar MindAR només requereix carregar els seus 
 <html>
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
   </head>
   <body>
     <!-- 1. Inicialitzar MindAR apuntant al nostre arxiu compilat -->
-    <a-scene mindar-image="imageTargetSrc: ./assets/targets.mind;" color-space="sRGB" renderer="colorManagement: true, physicallyCorrectLights" vr-mode-ui="enabled: false" device-orientation-permission-ui="enabled: false">
+    <a-scene mindar-image="imageTargetSrc: ./assets/targets.mind;" color-space="sRGB" renderer="colorManagement: true;" vr-mode-ui="enabled: false" device-orientation-permission-ui="enabled: false">
       
       <a-camera position="0 0 0" look-controls="enabled: false"></a-camera>
       

@@ -2,7 +2,7 @@
 
 Face Tracking detects our face using the front camera and allows us to add accessories, masks, or visual effects attached to different parts of our face, very similar to Instagram or Snapchat filters.
 
-## 3.1 Basic Face Tracking Template
+## 2.1 Basic Face Tracking Template
 
 Unlike image tracking, face tracking uses a slightly different MindAR script in the header. Create a new HTML file, for example `face.html`, with this code:
 
@@ -10,13 +10,13 @@ Unlike image tracking, face tracking uses a slightly different MindAR script in 
 <html>
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+    <script src="https://aframe.io/releases/1.5.0/aframe.min.js"></script>
     <!-- Note: here we load mindar-face-aframe -->
     <script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-face-aframe.prod.js"></script>
   </head>
   <body>
     <!-- The mindar-face property initializes face tracking -->
-    <a-scene mindar-face embedded color-space="sRGB" renderer="colorManagement: true, physicallyCorrectLights" vr-mode-ui="enabled: false" device-orientation-permission-ui="enabled: false">
+    <a-scene mindar-face embedded color-space="sRGB" renderer="colorManagement: true;" vr-mode-ui="enabled: false" device-orientation-permission-ui="enabled: false">
       <a-camera active="false" position="0 0 0"></a-camera>
 
       <!-- This anchor tracks the area between the eyebrows (anchorIndex: 168) -->
@@ -30,7 +30,7 @@ Unlike image tracking, face tracking uses a slightly different MindAR script in 
 
 If you test this code, you will see a small red sphere located exactly between your eyes (which corresponds to anchor number 168). As you move your head, the red sphere will follow you.
 
-## 3.2 The Anchor System
+## 2.2 The Anchor System
 
 MindAR automatically detects 468 key points on a human face using *MediaPipe*. To place virtual elements in specific areas, you must indicate the exact point using the `anchorIndex` attribute.
 
@@ -42,7 +42,7 @@ Here are some of the most commonly used points:
 
 You just need to change the `anchorIndex` of your `a-entity`, and the internal object will follow the part you selected.
 
-## 3.3 Placing 3D Accessories
+## 2.3 Placing 3D Accessories
 
 Just like with images, we can import a `.glb` model (for example, downloaded 3D glasses) and insert it into the corresponding anchor:
 

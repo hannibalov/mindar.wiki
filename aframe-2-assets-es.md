@@ -5,7 +5,7 @@ Paso anterior: [<<<Escena](aframe-1-escena-es)
 En este segundo paso crearemos un recurso de textura y una forma primitiva donde aplicarlo. Encontraréis el código entero en el repositorio: https://github.com/hannibalov/mindar/blob/main/aframe/3_assets.html
 En dicho repositorio también encontraréis el archivo de imagen de ejemplo usado ([oxid.png](https://github.com/hannibalov/mindar/blob/main/assets/oxid.png)), aunque podéis usar cualquier imagen de vuestro ordenador colocándola en vuestro proyecto o en la carpeta `assets/`.
 
-Para incorporar nuevos recursos a la escena, por ejemplo imágenes para texturar objetos, usamos el tag `<a-assets>` dentro del tal tag `<a-scene>` de la forma siguiente:
+Para incorporar nuevos recursos a la escena, por ejemplo imágenes para texturar objetos, usamos el tag `<a-assets>` dentro del tag `<a-scene>` de la forma siguiente:
 
 ```html
     <a-scene>
@@ -23,7 +23,7 @@ A continuación podemos añadir a la escena un objeto, por ejemplo una primitiva
       <a-box position="3 3 -10" rotation="0 45 45" scale="2 2 2" src="#boxTexture"></a-box>
 ```
 
-El código de la escena quedaría así (en este ejemplo el entorno 'arches' del paso 1 ha sido actualizado a 'yapavai', un desierto):
+El código de la escena quedaría así (en este ejemplo el entorno 'arches' del paso 1 ha sido actualizado a 'yavapai', un desierto):
 
 ```html
     <a-scene environment="preset: yavapai">
@@ -36,4 +36,4 @@ El código de la escena quedaría así (en este ejemplo el entorno 'arches' del 
 ```
 
 
-**Próximo paso:** [Animar objectos>>>](aframe-3-animacio-es)
+**Próximo paso:** [Animar objetos>>>](aframe-3-animacio-es)

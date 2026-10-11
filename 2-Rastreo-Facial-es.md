@@ -2,7 +2,7 @@
 
 El Face Tracking detecta nuestro rostro a través de la cámara frontal y nos permite añadir accesorios, máscaras, o efectos visuales fijados a distintas partes de nuestra cara de forma muy similar a los filtros de Instagram o Snapchat.
 
-## 3.1 Plantilla básica de rastreo facial
+## 2.1 Plantilla básica de rastreo facial
 
 A diferencia del rastreo de imágenes, el rastreo facial utiliza un script de MindAR ligeramente diferente en la cabecera. Crea un nuevo archivo HTML, por ejemplo `face.html`, con este código:
 
@@ -16,7 +16,7 @@ A diferencia del rastreo de imágenes, el rastreo facial utiliza un script de Mi
   </head>
   <body>
     <!-- La propiedad mindar-face inicializa el seguimiento facial -->
-    <a-scene mindar-face embedded color-space="sRGB" renderer="colorManagement: true, physicallyCorrectLights" vr-mode-ui="enabled: false" device-orientation-permission-ui="enabled: false">
+    <a-scene mindar-face embedded color-space="sRGB" renderer="colorManagement: true;" vr-mode-ui="enabled: false" device-orientation-permission-ui="enabled: false">
       <a-camera active="false" position="0 0 0"></a-camera>
 
       <!-- Este anclaje rastrea el entrecejo (anchorIndex: 168) -->
@@ -30,7 +30,7 @@ A diferencia del rastreo de imágenes, el rastreo facial utiliza un script de Mi
 
 Si pruebas este código, verás una pequeña esfera roja ubicada exactamente entre tus ojos (que corresponde al ancla número 168). A medida que muevas tu cabeza, la esfera roja te seguirá.
 
-## 3.2 El Sistema de Anclajes (Anchors)
+## 2.2 El Sistema de Anclajes (Anchors)
 
 MindAR detecta automáticamente 468 puntos clave en un rostro humano mediante *MediaPipe*. Para colocar elementos virtuales en zonas concretas, debes indicar el punto exacto usando el atributo `anchorIndex`.
 
@@ -42,7 +42,7 @@ Aquí tienes algunos de los puntos más utilizados:
 
 Solo necesitas cambiar el `anchorIndex` de tu `a-entity` y el objeto interno seguirá la parte que hayas seleccionado.
 
-## 3.3 Colocando Accesorios 3D
+## 2.3 Colocando Accesorios 3D
 
 Al igual que en las imágenes, podemos importar un modelo `.glb` (por ejemplo, unas gafas 3D descargadas) e insertarlo en el anclaje correspondiente:
 

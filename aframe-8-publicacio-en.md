@@ -14,15 +14,37 @@ Fortunately, there are many free static web hosting services available today tha
 
 One of the most direct, convenient, and standard ways to host your web project is by using **GitHub Pages**.
 
-### Instructions to publish:
-1. Make sure you have an account on [GitHub](https://github.com/) and create a repository for your project.
-2. Upload all your project files (`index.html`, images, 3D models, and resources in folders like `assets/`) to the main branch of your repository.
-3. In your GitHub repository's web interface, navigate to the **Settings** tab in the top navigation bar.
-4. In the left navigation menu, click on **Pages**.
-5. Under the **Build and deployment > Branch** section, select your main branch (usually **main** or **master**).
-6. Leave the folder as `/root` and click **Save**.
+### Step-by-step instructions to publish:
 
-Wait a couple of minutes. When you refresh the page, GitHub Pages will display a message indicating that your website is published, along with a public link format: `https://[your-username].github.io/[repository-name]/`
+#### 1. Create the repository on GitHub
+1. Sign in to [GitHub](https://github.com/) and click **New** to create a new repository.
+2. Enter a repository name (for example, `my-ar-project`).
+3. **Crucial:** Make sure to set the repository to **Public**. On free GitHub accounts, GitHub Pages only works for public repositories.
+4. Click **Create repository**.
+
+#### 2. Prepare your project files
+Before uploading your project, make sure to follow these three essential rules:
+* **Main file:** Your main scene file must be named `index.html` and be located at the root of the repository (not inside subfolders). If named differently, visitors will get a 404 error upon loading the site.
+* **Relative paths:** In your HTML code, all references to images, textures, and 3D models must use relative paths (for example: `src="./assets/model.glb"` or `src="oxid.png"`). Never use leading-slash absolute paths (such as `/assets/...`) or local disk paths (`C:/...` or `file:///...`).
+* **Case sensitivity:** GitHub's Linux servers are strictly case-sensitive. If your directory is called `assets/`, it must be written in lowercase in your HTML code as well.
+
+#### 3. Upload your files to GitHub
+The easiest way without using terminal commands:
+1. On your newly created GitHub repository page, click the **"uploading an existing file"** link (or the top button **Add file > Upload files**).
+2. Drag and drop your `index.html` file and your `assets/` folder (with all 3D models and textures) into the browser window.
+3. At the bottom, click the green **Commit changes** button.
+
+#### 4. Enable GitHub Pages
+1. Navigate to the **Settings** tab in your repository's top navigation bar.
+2. In the left navigation menu, click on **Pages**.
+3. Under the **Build and deployment** section:
+   - For **Source**, ensure **Deploy from a branch** is selected.
+   - For **Branch**, select your primary branch (**main** or **master**).
+   - For folder, keep **/ (root)** selected.
+   - Click the **Save** button.
+
+Wait 1 to 2 minutes. When you refresh the page, GitHub Pages will display a notification that your site is published (*"Your site is live at..."*), along with a public URL:  
+`https://[your-username].github.io/[repository-name]/`
 
 ## Share with ease (Generating a QR code)
 
