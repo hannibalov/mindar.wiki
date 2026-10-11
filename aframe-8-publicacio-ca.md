@@ -29,10 +29,35 @@ Abans de pujar el teu projecte, assegura't de complir aquestes tres regles d'or:
 * **Majúscules i minúscules:** Els servidors de GitHub distingeixen estrictament entre majúscules i minúscules. Si la teva carpeta es diu `assets/`, al teu HTML ha de figurar en minúscules.
 
 #### 3. Pujar els fitxers a GitHub
-El mètode més senzill sense utilitzar comandes de terminal:
-1. A la pàgina del teu repositori acabat de crear a GitHub, fes clic a l'enllaç **"uploading an existing file"** (o al botó superior **Add file > Upload files**).
-2. Arrossega i deixa anar des del teu ordinador el fitxer `index.html` i la carpeta `assets/` amb tots els teus models i textures.
-3. A la part inferior, fes clic al botó verd **Commit changes**.
+Pots triar qualsevol d'aquests dos mètodes:
+
+* **Opció A: Des del web de GitHub (sense comandes)**
+  1. A la pàgina del teu repositori acabat de crear a GitHub, fes clic a l'enllaç **"uploading an existing file"** (o al menú superior **Add file > Upload files**).
+  2. Arrossega i deixa anar des del teu explorador d'arxius el fitxer `index.html` i la carpeta `assets/` amb tots els teus models i textures.
+  3. A la part inferior, fes clic al botó verd **Commit changes**.
+
+* **Opció B: Des del terminal amb Git (comandes essencials)**
+  Si tens Git instal·lat i prefereixes utilitzar el terminal (o la consola integrada de VS Code obrint-la amb ``Ctrl + ` `` o `Cmd + J`):
+  ```bash
+  # 1. Inicialitzar el repositori a la carpeta del teu projecte (només el primer cop)
+  git init
+
+  # 2. Afegir tots els fitxers
+  git add .
+
+  # 3. Guardar el primer punt de control
+  git commit -m "Primera versió del meu projecte"
+
+  # 4. Assegurar que la branca principal es digui main
+  git branch -M main
+
+  # 5. Connectar amb el teu repositori a GitHub (substitueix per la URL del teu repositori)
+  git remote add origin https://github.com/[el-teu-usuari]/[el-teu-repositori].git
+
+  # 6. Pujar els teus fitxers a GitHub
+  git push -u origin main
+  ```
+  *(💡 Per pujar canvis que facis en el futur, només et caldrà executar: `git add .`, `git commit -m "missatge"` i `git push`).*
 
 #### 4. Activar GitHub Pages
 1. Entra a la pestanya **Settings** (Configuració) a la barra superior del teu repositori.

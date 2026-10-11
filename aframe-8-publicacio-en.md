@@ -29,10 +29,35 @@ Before uploading your project, make sure to follow these three essential rules:
 * **Case sensitivity:** GitHub's Linux servers are strictly case-sensitive. If your directory is called `assets/`, it must be written in lowercase in your HTML code as well.
 
 #### 3. Upload your files to GitHub
-The easiest way without using terminal commands:
-1. On your newly created GitHub repository page, click the **"uploading an existing file"** link (or the top button **Add file > Upload files**).
-2. Drag and drop your `index.html` file and your `assets/` folder (with all 3D models and textures) into the browser window.
-3. At the bottom, click the green **Commit changes** button.
+You can choose either of these two methods:
+
+* **Option A: Via GitHub web interface (no commands required)**
+  1. On your newly created GitHub repository page, click the **"uploading an existing file"** link (or the top button **Add file > Upload files**).
+  2. Drag and drop your `index.html` file and your `assets/` folder (with all 3D models and textures) into the browser window.
+  3. At the bottom, click the green **Commit changes** button.
+
+* **Option B: Via terminal using Git (essential commands)**
+  If you have Git installed and prefer using the terminal (or VS Code's integrated terminal with ``Ctrl + ` `` or `Cmd + J`):
+  ```bash
+  # 1. Initialize the repository in your project folder (first time only)
+  git init
+
+  # 2. Stage all files
+  git add .
+
+  # 3. Commit your changes
+  git commit -m "Initial project commit"
+
+  # 4. Ensure the main branch is named main
+  git branch -M main
+
+  # 5. Link to your GitHub repository (replace with your repository URL)
+  git remote add origin https://github.com/[your-username]/[your-repository].git
+
+  # 6. Push files to GitHub
+  git push -u origin main
+  ```
+  *(💡 To push future updates, you will only need to run: `git add .`, `git commit -m "your message"`, and `git push`).*
 
 #### 4. Enable GitHub Pages
 1. Navigate to the **Settings** tab in your repository's top navigation bar.

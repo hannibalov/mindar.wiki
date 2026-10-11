@@ -29,10 +29,35 @@ Antes de subir tu proyecto, asegúrate de cumplir estas tres reglas de oro:
 * **Mayúsculas y minúsculas:** Los servidores de GitHub distinguen estrictamente entre mayúsculas y minúsculas. Si tu carpeta se llama `assets/`, en tu HTML debe figurar en minúsculas.
 
 #### 3. Subir los archivos a GitHub
-El método más sencillo sin usar comandos de terminal:
-1. En la página de tu repositorio recién creado en GitHub, haz clic en el enlace **"uploading an existing file"** (o en el botón superior **Add file > Upload files**).
-2. Arrastra y suelta desde tu ordenador el archivo `index.html` y la carpeta `assets/` con todos tus modelos y texturas.
-3. En la parte inferior, haz clic en el botón verde **Commit changes**.
+Puedes elegir cualquiera de estos dos métodos:
+
+* **Opción A: Desde la web de GitHub (sin comandos)**
+  1. En la página de tu repositorio recién creado en GitHub, haz clic en el enlace **"uploading an existing file"** (o en el menú superior **Add file > Upload files**).
+  2. Arrastra y suelta desde tu explorador de archivos el archivo `index.html` y la carpeta `assets/` con todos tus modelos y texturas.
+  3. En la parte inferior, haz clic en el botón verde **Commit changes**.
+
+* **Opción B: Desde la terminal con Git (comandos esenciales)**
+  Si tienes Git instalado y prefieres usar la terminal (o la consola integrada de VS Code abriéndola con ``Ctrl + ` `` o `Cmd + J`):
+  ```bash
+  # 1. Inicializar el repositorio en la carpeta de tu proyecto (solo la primera vez)
+  git init
+
+  # 2. Añadir todos los archivos
+  git add .
+
+  # 3. Guardar el primer punto de control
+  git commit -m "Primera versión de mi proyecto"
+
+  # 4. Asegurar que la rama principal se llame main
+  git branch -M main
+
+  # 5. Conectar con tu repositorio en GitHub (sustituye por la URL de tu repositorio)
+  git remote add origin https://github.com/[tu-usuario]/[tu-repositorio].git
+
+  # 6. Subir tus archivos a GitHub
+  git push -u origin main
+  ```
+  *(💡 Para subir cambios que hagas en el futuro, solo necesitarás ejecutar: `git add .`, `git commit -m "mensaje"` y `git push`).*
 
 #### 4. Activar GitHub Pages
 1. Entra en la pestaña **Settings** (Configuración) en la barra superior de tu repositorio.
